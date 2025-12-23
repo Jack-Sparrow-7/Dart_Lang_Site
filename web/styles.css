@@ -1,0 +1,519 @@
+/* ================================================================
+   Dart Website - Custom Styles
+   ================================================================ */
+
+/* Base Reset & Utilities */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Smooth scrolling for the entire page */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Hide scrollbar on body but keep functionality */
+body {
+    scrollbar-width: thin;
+    scrollbar-color: rgba(1, 117, 194, 0.5) transparent;
+}
+
+body::-webkit-scrollbar {
+    width: 8px;
+}
+
+body::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+body::-webkit-scrollbar-thumb {
+    background: rgba(1, 117, 194, 0.5);
+    border-radius: 4px;
+}
+
+body::-webkit-scrollbar-thumb:hover {
+    background: rgba(1, 117, 194, 0.7);
+}
+
+/* ================================================================
+   Navbar Styles
+   ================================================================ */
+#navbar {
+    transition: background-color 0.3s ease, backdrop-filter 0.3s ease, box-shadow 0.3s ease;
+}
+
+#navbar.scrolled {
+    background-color: rgba(10, 14, 26, 0.95);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.3);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+/* ================================================================
+   Hero Section Background
+   ================================================================ */
+.hero-bg {
+    background: radial-gradient(ellipse 80% 50% at 50% -20%, rgba(1, 117, 194, 0.15), transparent),
+        radial-gradient(ellipse 60% 40% at 80% 60%, rgba(19, 185, 253, 0.1), transparent),
+        radial-gradient(ellipse 50% 50% at 20% 80%, rgba(1, 117, 194, 0.08), transparent);
+}
+
+/* ================================================================
+   Fade-in Animation for scroll reveals
+   ================================================================ */
+.fade-in-element {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+}
+
+.fade-in-element.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* ================================================================
+   Card Styles
+   ================================================================ */
+.feature-card {
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.05), rgba(255, 255, 255, 0.02));
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.feature-card:hover {
+    border-color: rgba(1, 117, 194, 0.4);
+    transform: translateY(-8px);
+    box-shadow: 0 25px 50px -12px rgba(1, 117, 194, 0.25);
+}
+
+.ecosystem-card {
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.03), rgba(255, 255, 255, 0.01));
+    border: 1px solid rgba(255, 255, 255, 0.06);
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.ecosystem-card:hover {
+    border-color: rgba(19, 185, 253, 0.3);
+    transform: translateY(-4px);
+    box-shadow: 0 20px 40px -15px rgba(19, 185, 253, 0.2);
+}
+
+/* ================================================================
+   Code Window Styles
+   ================================================================ */
+.code-window {
+    background: linear-gradient(145deg, #1a1f2e, #151821);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 25px 60px -15px rgba(0, 0, 0, 0.5),
+        inset 0 1px 0 rgba(255, 255, 255, 0.05);
+}
+
+.code-window-header {
+    display: flex;
+    align-items: center;
+    padding: 16px 20px;
+    background: rgba(0, 0, 0, 0.3);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.code-window-dots {
+    display: flex;
+    gap: 8px;
+}
+
+.code-window-dots span {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+}
+
+.code-window-dots span:nth-child(1) {
+    background: #ff5f56;
+}
+
+.code-window-dots span:nth-child(2) {
+    background: #ffbd2e;
+}
+
+.code-window-dots span:nth-child(3) {
+    background: #27ca40;
+}
+
+.code-window-title {
+    flex: 1;
+    text-align: center;
+    font-size: 14px;
+    color: rgba(255, 255, 255, 0.5);
+    font-family: 'JetBrains Mono', monospace;
+}
+
+/* ================================================================
+   Syntax Highlighting
+   ================================================================ */
+.code-keyword {
+    color: #c792ea;
+}
+
+.code-function {
+    color: #82aaff;
+}
+
+.code-string {
+    color: #c3e88d;
+}
+
+.code-comment {
+    color: #546e7a;
+}
+
+.code-number {
+    color: #f78c6c;
+}
+
+.code-type {
+    color: #ffcb6b;
+}
+
+.code-class {
+    color: #89ddff;
+}
+
+.code-variable {
+    color: #eeffff;
+}
+
+.code-operator {
+    color: #89ddff;
+}
+
+/* ================================================================
+   Gradient Text
+   ================================================================ */
+.gradient-text {
+    background: linear-gradient(135deg, #0175C2, #13B9FD);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.gradient-text-warm {
+    background: linear-gradient(135deg, #f59e0b, #ef4444);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+/* ================================================================
+   Button Styles
+   ================================================================ */
+.btn-primary {
+    background: linear-gradient(135deg, #0175C2, #13B9FD);
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.btn-primary::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+    transition: left 0.5s ease;
+}
+
+.btn-primary:hover::before {
+    left: 100%;
+}
+
+.btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 30px -10px rgba(1, 117, 194, 0.5);
+}
+
+.btn-secondary {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    transition: all 0.3s ease;
+}
+
+.btn-secondary:hover {
+    background: rgba(255, 255, 255, 0.1);
+    border-color: rgba(255, 255, 255, 0.2);
+    transform: translateY(-2px);
+}
+
+/* ================================================================
+   Stats & Numbers
+   ================================================================ */
+.stat-number {
+    background: linear-gradient(135deg, #fff, #87ceeb);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+/* ================================================================
+   Glow Effects
+   ================================================================ */
+.glow-blue {
+    box-shadow: 0 0 40px rgba(1, 117, 194, 0.3);
+}
+
+.glow-cyan {
+    box-shadow: 0 0 40px rgba(19, 185, 253, 0.3);
+}
+
+.hover-glow:hover {
+    box-shadow: 0 0 60px rgba(1, 117, 194, 0.4);
+}
+
+/* ================================================================
+   Link Styles
+   ================================================================ */
+.link-underline {
+    position: relative;
+}
+
+.link-underline::after {
+    content: '';
+    position: absolute;
+    bottom: -2px;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background: linear-gradient(90deg, #0175C2, #13B9FD);
+    transition: width 0.3s ease;
+}
+
+.link-underline:hover::after {
+    width: 100%;
+}
+
+/* ================================================================
+   Section Backgrounds
+   ================================================================ */
+.section-gradient {
+    background: linear-gradient(180deg, transparent, rgba(1, 117, 194, 0.02), transparent);
+}
+
+.section-alt {
+    background: rgba(255, 255, 255, 0.01);
+}
+
+/* ================================================================
+   Platform Icons
+   ================================================================ */
+.platform-icon {
+    width: 48px;
+    height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 12px;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    transition: all 0.3s ease;
+}
+
+.platform-icon:hover {
+    background: rgba(1, 117, 194, 0.2);
+    border-color: rgba(1, 117, 194, 0.4);
+    transform: scale(1.1);
+}
+
+/* ================================================================
+   Screen Reader Only (Accessibility)
+   ================================================================ */
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
+
+.sr-only:focus,
+.sr-only.focus:not-sr-only {
+    position: absolute;
+    width: auto;
+    height: auto;
+    padding: inherit;
+    margin: inherit;
+    overflow: visible;
+    clip: auto;
+    white-space: normal;
+}
+
+/* ================================================================
+   Hot Reload Animation
+   ================================================================ */
+.hot-reload-pulse {
+    animation: hotReloadPulse 2s ease-in-out infinite;
+}
+
+@keyframes hotReloadPulse {
+
+    0%,
+    100% {
+        box-shadow: 0 0 0 0 rgba(245, 158, 11, 0.4);
+    }
+
+    50% {
+        box-shadow: 0 0 0 20px rgba(245, 158, 11, 0);
+    }
+}
+
+/* ================================================================
+   Comparison Table Styles
+   ================================================================ */
+.comparison-table {
+    overflow-x: auto;
+}
+
+.comparison-table table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.comparison-table th,
+.comparison-table td {
+    padding: 16px 20px;
+    text-align: center;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.comparison-table th {
+    background: rgba(1, 117, 194, 0.1);
+    font-weight: 600;
+    color: #13B9FD;
+}
+
+.comparison-table td:first-child {
+    text-align: left;
+    font-weight: 500;
+}
+
+.comparison-table tr:hover {
+    background: rgba(255, 255, 255, 0.02);
+}
+
+/* Feature support indicators */
+.feature-full {
+    color: #22c55e;
+}
+
+.feature-partial {
+    color: #f59e0b;
+}
+
+.feature-none {
+    color: #ef4444;
+}
+
+/* ================================================================
+   Compilation Diagram
+   ================================================================ */
+.compilation-flow {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 24px;
+    flex-wrap: wrap;
+}
+
+.compilation-node {
+    padding: 16px 24px;
+    border-radius: 12px;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.compilation-node:hover {
+    background: rgba(1, 117, 194, 0.15);
+    border-color: rgba(1, 117, 194, 0.4);
+}
+
+.compilation-arrow {
+    color: rgba(255, 255, 255, 0.3);
+    font-size: 24px;
+}
+
+/* ================================================================
+   Responsive Adjustments
+   ================================================================ */
+@media (max-width: 768px) {
+    .code-window {
+        font-size: 12px;
+    }
+
+    .compilation-flow {
+        flex-direction: column;
+        gap: 16px;
+    }
+
+    .compilation-arrow {
+        transform: rotate(90deg);
+    }
+
+    .comparison-table {
+        font-size: 14px;
+    }
+
+    .comparison-table th,
+    .comparison-table td {
+        padding: 12px 10px;
+    }
+}
+
+/* ================================================================
+   Loading States
+   ================================================================ */
+.skeleton {
+    background: linear-gradient(90deg, rgba(255, 255, 255, 0.05), rgba(255, 255, 255, 0.1), rgba(255, 255, 255, 0.05));
+    background-size: 200% 100%;
+    animation: skeleton 1.5s infinite;
+    border-radius: 8px;
+}
+
+@keyframes skeleton {
+    0% {
+        background-position: 200% 0;
+    }
+
+    100% {
+        background-position: -200% 0;
+    }
+}
+
+/* ================================================================
+   Additional Type Safety Section Styles
+   ================================================================ */
+.type-safety-gradient {
+    background: linear-gradient(135deg, rgba(34, 197, 94, 0.05), transparent);
+}
+
+/* ================================================================
+   Footer Styles
+   ================================================================ */
+footer {
+    background: linear-gradient(180deg, rgba(6, 9, 18, 0), rgba(6, 9, 18, 1));
+}
+
+footer a {
+    transition: color 0.3s ease;
+}

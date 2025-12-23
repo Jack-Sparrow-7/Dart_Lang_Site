@@ -1,0 +1,2186 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Primary Meta Tags -->
+  <title>Dart Programming Language | Build Apps for Any Platform</title>
+  <meta name="title" content="Dart Programming Language | Build Apps for Any Platform">
+  <meta name="description"
+    content="Dart is an approachable, portable, and productive language for high-quality apps on any platform. Build with Flutter, compile to native code, JavaScript, or WebAssembly.">
+  <meta name="keywords"
+    content="Dart, Flutter, programming language, Google, cross-platform, mobile development, web development, null safety, hot reload, native compilation">
+  <meta name="author" content="Dart Community">
+  <meta name="robots" content="index, follow">
+  <meta name="language" content="English">
+  <meta name="revisit-after" content="7 days">
+
+  <!-- Canonical URL -->
+  <link rel="canonical" href="https://dart.dev">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="https://dart.dev/assets/shared/dart/icon/64.png">
+  <link rel="apple-touch-icon" href="https://dart.dev/assets/shared/dart/icon/180.png">
+
+  <!-- Theme Color -->
+  <meta name="theme-color" content="#0175C2">
+  <meta name="msapplication-TileColor" content="#0175C2">
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://dart.dev">
+  <meta property="og:title" content="Dart Programming Language | Build Apps for Any Platform">
+  <meta property="og:description"
+    content="Dart is an approachable, portable, and productive language for high-quality apps on any platform. Build with Flutter, compile to native code, JavaScript, or WebAssembly.">
+  <meta property="og:image" content="https://dart.dev/assets/shared/dart-logo-for-shares.png">
+  <meta property="og:site_name" content="Dart">
+  <meta property="og:locale" content="en_US">
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@dart_lang">
+  <meta name="twitter:creator" content="@dart_lang">
+  <meta name="twitter:url" content="https://dart.dev">
+  <meta name="twitter:title" content="Dart Programming Language | Build Apps for Any Platform">
+  <meta name="twitter:description"
+    content="Dart is an approachable, portable, and productive language for high-quality apps on any platform. Build with Flutter, compile to native code, JavaScript, or WebAssembly.">
+  <meta name="twitter:image" content="https://dart.dev/assets/shared/dart-logo-for-shares.png">
+
+  <!-- Structured Data (JSON-LD) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "Dart Programming Language",
+    "alternateName": "Dart",
+    "url": "https://dart.dev",
+    "description": "Dart is an approachable, portable, and productive language for high-quality apps on any platform.",
+    "publisher": {
+      "@type": "Organization",
+      "name": "Google",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://dart.dev/assets/shared/dart/icon/64.png"
+      }
+    },
+    "potentialAction": {
+      "@type": "SearchAction",
+      "target": "https://dart.dev/search?q={search_term_string}",
+      "query-input": "required name=search_term_string"
+    }
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Dart SDK",
+    "operatingSystem": "Windows, macOS, Linux",
+    "applicationCategory": "DeveloperApplication",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    },
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "4.8",
+      "ratingCount": "50000"
+    }
+  }
+  </script>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap"
+    rel="stylesheet">
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            'dart-blue': '#0175C2',
+            'dart-cyan': '#13B9FD',
+            'dart-dark': '#0A0E1A',
+            'dart-darker': '#060912',
+            'dart-muted': '#B4C7E7',
+            'dart-card': 'rgba(255, 255, 255, 0.03)',
+          },
+          fontFamily: {
+            'sans': ['Inter', 'sans-serif'],
+            'mono': ['JetBrains Mono', 'monospace'],
+          },
+          animation: {
+            'fade-in': 'fadeIn 0.8s ease-out forwards',
+            'slide-up': 'slideUp 0.8s ease-out forwards',
+            'glow': 'glow 3s ease-in-out infinite',
+            'float': 'float 6s ease-in-out infinite',
+          },
+          keyframes: {
+            fadeIn: {
+              '0%': { opacity: '0' },
+              '100%': { opacity: '1' },
+            },
+            slideUp: {
+              '0%': { opacity: '0', transform: 'translateY(30px)' },
+              '100%': { opacity: '1', transform: 'translateY(0)' },
+            },
+            glow: {
+              '0%, 100%': { boxShadow: '0 0 40px rgba(1, 117, 194, 0.3)' },
+              '50%': { boxShadow: '0 0 80px rgba(19, 185, 253, 0.5)' },
+            },
+            float: {
+              '0%, 100%': { transform: 'translateY(0px)' },
+              '50%': { transform: 'translateY(-20px)' },
+            },
+          },
+        },
+      },
+    }
+  </script>
+
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- Dart Script -->
+  <script defer src="main.dart.js"></script>
+</head>
+
+<body class="bg-dart-dark text-white font-sans antialiased overflow-x-hidden">
+
+  <!-- Skip to main content for accessibility -->
+  <a href="#main-content"
+    class="sr-only focus:not-sr-only focus:absolute focus:top-4 focus:left-4 focus:z-[999] focus:px-4 focus:py-2 focus:bg-dart-blue focus:text-white focus:rounded-lg">
+    Skip to main content
+  </a>
+
+  <!-- Navigation -->
+  <nav id="navbar" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300" role="navigation"
+    aria-label="Main navigation">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+      <a href="#" class="flex items-center gap-3 group" aria-label="Dart - Home">
+        <div
+          class="w-10 h-10 rounded-xl flex items-center justify-center group-hover:scale-110 transition-transform overflow-hidden p-1.5">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/c/c6/Dart_logo.png"
+            alt="Dart programming language logo" class="w-full h-full object-contain" width="40" height="40">
+        </div>
+        <span
+          class="text-xl font-bold bg-gradient-to-r from-dart-blue to-dart-cyan bg-clip-text text-transparent">Dart</span>
+      </a>
+
+      <div class="hidden md:flex items-center gap-8">
+        <a href="#features" class="nav-link text-dart-muted hover:text-white transition-colors">Why Dart</a>
+        <a href="#ecosystem" class="nav-link text-dart-muted hover:text-white transition-colors">Ecosystem</a>
+        <a href="#compilation" class="nav-link text-dart-muted hover:text-white transition-colors">Platforms</a>
+        <a href="#community" class="nav-link text-dart-muted hover:text-white transition-colors">Community</a>
+      </div>
+
+      <div class="hidden md:flex items-center gap-4">
+        <a href="https://dart.dev/guides" target="_blank" rel="noopener noreferrer"
+          class="px-4 py-2 text-dart-muted hover:text-white transition-colors">Docs</a>
+        <a href="https://dart.dev/get-dart" target="_blank" rel="noopener noreferrer"
+          class="px-5 py-2.5 rounded-xl bg-gradient-to-r from-dart-blue to-dart-cyan text-white font-medium hover:shadow-lg hover:shadow-dart-blue/30 transition-all hover:scale-105">
+          Get Started
+        </a>
+      </div>
+
+      <!-- Mobile Menu Button -->
+      <button id="mobile-menu-btn" class="md:hidden p-2 text-dart-muted hover:text-white" aria-label="Open mobile menu"
+        aria-expanded="false" aria-controls="mobile-menu">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+      </button>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="hidden md:hidden bg-dart-darker/95 backdrop-blur-xl border-t border-white/5">
+      <div class="px-6 py-4 space-y-4">
+        <a href="#features" class="block text-dart-muted hover:text-white transition-colors">Why Dart</a>
+        <a href="#ecosystem" class="block text-dart-muted hover:text-white transition-colors">Ecosystem</a>
+        <a href="#compilation" class="block text-dart-muted hover:text-white transition-colors">Platforms</a>
+        <a href="#community" class="block text-dart-muted hover:text-white transition-colors">Community</a>
+        <a href="https://dart.dev/get-dart" target="_blank" rel="noopener noreferrer"
+          class="inline-block px-5 py-2.5 rounded-xl bg-gradient-to-r from-dart-blue to-dart-cyan text-white font-medium">
+          Get Started
+        </a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Main Content -->
+  <main id="main-content">
+
+    <!-- Hero Section -->
+    <section id="hero" class="relative min-h-screen flex items-center justify-center pt-20 overflow-hidden">
+      <!-- Animated Background -->
+      <div class="absolute inset-0 hero-bg">
+        <div class="absolute top-1/4 left-1/4 w-96 h-96 bg-dart-blue/20 rounded-full blur-3xl animate-float"></div>
+        <div class="absolute bottom-1/4 right-1/4 w-80 h-80 bg-dart-cyan/20 rounded-full blur-3xl animate-float"
+          style="animation-delay: -3s;"></div>
+        <div
+          class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-gradient-to-r from-dart-blue/10 to-dart-cyan/10 rounded-full blur-3xl">
+        </div>
+      </div>
+
+      <!-- Grid Pattern Overlay -->
+      <div class="absolute inset-0 grid-pattern opacity-30"></div>
+
+      <div class="relative z-10 max-w-6xl mx-auto px-6 text-center">
+        <div class="fade-in-element opacity-0">
+          <span
+            class="inline-block px-4 py-2 rounded-full bg-dart-blue/10 border border-dart-blue/30 text-dart-cyan text-sm font-medium mb-8">
+            ✨ Built by Google, loved by developers worldwide
+          </span>
+        </div>
+
+        <h1 class="fade-in-element opacity-0 text-5xl md:text-7xl lg:text-8xl font-bold leading-tight mb-6"
+          style="animation-delay: 0.1s;">
+          <span class="bg-gradient-to-r from-white via-dart-cyan to-dart-blue bg-clip-text text-transparent">
+            One Language.
+          </span>
+          <br>
+          <span class="text-white">Infinite Possibilities.</span>
+        </h1>
+
+        <p class="fade-in-element opacity-0 max-w-2xl mx-auto text-xl md:text-2xl text-dart-muted mb-12 leading-relaxed"
+          style="animation-delay: 0.2s;">
+          Fast, expressive, and safe — Dart empowers you to build beautiful apps for mobile, web, desktop, and server
+          from
+          a single codebase.
+        </p>
+
+        <div class="fade-in-element opacity-0 flex flex-col sm:flex-row items-center justify-center gap-4"
+          style="animation-delay: 0.3s;">
+          <a href="https://dart.dev/get-dart" target="_blank" rel="noopener noreferrer"
+            class="group px-8 py-4 rounded-2xl bg-gradient-to-r from-dart-blue to-dart-cyan text-white font-semibold text-lg hover:shadow-2xl hover:shadow-dart-blue/40 transition-all hover:scale-105 flex items-center gap-2">
+            Get Started
+            <svg class="w-5 h-5 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor"
+              viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+            </svg>
+          </a>
+          <a href="#ecosystem"
+            class="px-8 py-4 rounded-2xl bg-white/5 border border-white/10 text-white font-semibold text-lg hover:bg-white/10 hover:border-white/20 transition-all backdrop-blur-sm">
+            Explore Ecosystem
+          </a>
+        </div>
+
+        <!-- Stats -->
+        <div class="fade-in-element opacity-0 grid grid-cols-2 md:grid-cols-4 gap-6 mt-20 max-w-4xl mx-auto"
+          style="animation-delay: 0.5s;">
+          <div
+            class="stat-card p-6 rounded-2xl bg-white/5 backdrop-blur-sm border border-white/5 hover:border-dart-blue/30 transition-all">
+            <div
+              class="text-3xl md:text-4xl font-bold bg-gradient-to-r from-dart-blue to-dart-cyan bg-clip-text text-transparent">
+              500K+</div>
+            <div class="text-dart-muted text-sm mt-1">Active Developers</div>
+          </div>
+          <div
+            class="stat-card p-6 rounded-2xl bg-white/5 backdrop-blur-sm border border-white/5 hover:border-dart-blue/30 transition-all">
+            <div
+              class="text-3xl md:text-4xl font-bold bg-gradient-to-r from-dart-blue to-dart-cyan bg-clip-text text-transparent">
+              1M+</div>
+            <div class="text-dart-muted text-sm mt-1">Apps Built</div>
+          </div>
+          <div
+            class="stat-card p-6 rounded-2xl bg-white/5 backdrop-blur-sm border border-white/5 hover:border-dart-blue/30 transition-all">
+            <div
+              class="text-3xl md:text-4xl font-bold bg-gradient-to-r from-dart-blue to-dart-cyan bg-clip-text text-transparent">
+              55K+</div>
+            <div class="text-dart-muted text-sm mt-1">Pub Packages</div>
+          </div>
+          <div
+            class="stat-card p-6 rounded-2xl bg-white/5 backdrop-blur-sm border border-white/5 hover:border-dart-blue/30 transition-all">
+            <div
+              class="text-3xl md:text-4xl font-bold bg-gradient-to-r from-dart-blue to-dart-cyan bg-clip-text text-transparent">
+              13+</div>
+            <div class="text-dart-muted text-sm mt-1">Years of Evolution</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Dart Section -->
+    <section id="features" class="py-32 relative">
+      <div class="max-w-7xl mx-auto px-6">
+        <div class="text-center mb-20">
+          <span
+            class="fade-in-element opacity-0 inline-block px-4 py-2 rounded-full bg-dart-cyan/10 border border-dart-cyan/30 text-dart-cyan text-sm font-medium mb-6">
+            Why Choose Dart?
+          </span>
+          <h2 class="fade-in-element opacity-0 text-4xl md:text-5xl lg:text-6xl font-bold mb-6">
+            Built for <span class="bg-gradient-to-r from-dart-blue to-dart-cyan bg-clip-text text-transparent">Developer
+              Joy</span>
+          </h2>
+          <p class="fade-in-element opacity-0 max-w-2xl mx-auto text-xl text-dart-muted">
+            Modern features, powerful tooling, and a clean syntax that makes coding a pleasure.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+          <!-- Performance Card -->
+          <div
+            class="fade-in-element opacity-0 feature-card group p-8 rounded-3xl bg-gradient-to-br from-white/5 to-transparent border border-white/5 hover:border-dart-blue/30 transition-all duration-500 hover:-translate-y-2">
+            <div
+              class="w-14 h-14 rounded-2xl bg-gradient-to-br from-dart-blue to-dart-cyan flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+              <svg class="w-7 h-7 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z" />
+              </svg>
+            </div>
+            <h3 class="text-xl font-bold mb-3">Blazing Fast</h3>
+            <p class="text-dart-muted leading-relaxed">
+              Native compilation delivers exceptional runtime performance. AOT for production, JIT for development.
+            </p>
+          </div>
+
+          <!-- Type Safety Card -->
+          <div
+            class="fade-in-element opacity-0 feature-card group p-8 rounded-3xl bg-gradient-to-br from-white/5 to-transparent border border-white/5 hover:border-dart-blue/30 transition-all duration-500 hover:-translate-y-2"
+            style="animation-delay: 0.1s;">
+            <div
+              class="w-14 h-14 rounded-2xl bg-gradient-to-br from-dart-blue to-dart-cyan flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+              <svg class="w-7 h-7 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                  d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+              </svg>
+            </div>
+            <h3 class="text-xl font-bold mb-3">Sound Type Safety</h3>
+            <p class="text-dart-muted leading-relaxed">
+              Catch bugs at compile time with a robust type system. Sound null safety eliminates null reference errors.
+            </p>
+          </div>
+
+          <!-- Developer Happiness Card -->
+          <div
+            class="fade-in-element opacity-0 feature-card group p-8 rounded-3xl bg-gradient-to-br from-white/5 to-transparent border border-white/5 hover:border-dart-blue/30 transition-all duration-500 hover:-translate-y-2"
+            style="animation-delay: 0.2s;">
+            <div
+              class="w-14 h-14 rounded-2xl bg-gradient-to-br from-dart-blue to-dart-cyan flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+              <svg class="w-7 h-7 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                  d="M14.828 14.828a4 4 0 01-5.656 0M9 10h.01M15 10h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+              </svg>
+            </div>
+            <h3 class="text-xl font-bold mb-3">Developer Joy</h3>
+            <p class="text-dart-muted leading-relaxed">
+              Clean, readable syntax that's easy to learn. Hot reload for instant feedback during development.
+            </p>
+          </div>
+
+          <!-- Cross-Platform Card -->
+          <div
+            class="fade-in-element opacity-0 feature-card group p-8 rounded-3xl bg-gradient-to-br from-white/5 to-transparent border border-white/5 hover:border-dart-blue/30 transition-all duration-500 hover:-translate-y-2"
+            style="animation-delay: 0.3s;">
+            <div
+              class="w-14 h-14 rounded-2xl bg-gradient-to-br from-dart-blue to-dart-cyan flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+              <svg class="w-7 h-7 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                  d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+              </svg>
+            </div>
+            <h3 class="text-xl font-bold mb-3">Cross-Platform</h3>
+            <p class="text-dart-muted leading-relaxed">
+              Write once, deploy everywhere — mobile, web, desktop, and backend from a single codebase.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Ecosystem Section -->
+    <section id="ecosystem" class="py-32 relative bg-gradient-to-b from-dart-dark via-dart-darker to-dart-dark">
+      <div class="max-w-7xl mx-auto px-6">
+        <div class="text-center mb-20">
+          <span
+            class="fade-in-element opacity-0 inline-block px-4 py-2 rounded-full bg-dart-blue/10 border border-dart-blue/30 text-dart-cyan text-sm font-medium mb-6">
+            The Dart Ecosystem
+          </span>
+          <h2 class="fade-in-element opacity-0 text-4xl md:text-5xl lg:text-6xl font-bold mb-6">
+            Powerful <span
+              class="bg-gradient-to-r from-dart-blue to-dart-cyan bg-clip-text text-transparent">Frameworks</span>
+          </h2>
+          <p class="fade-in-element opacity-0 max-w-2xl mx-auto text-xl text-dart-muted">
+            A thriving ecosystem with frameworks for every platform and use case.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+          <!-- Flutter -->
+          <div
+            class="fade-in-element opacity-0 ecosystem-card group relative p-8 rounded-3xl bg-gradient-to-br from-white/5 to-transparent border border-white/10 hover:border-[#54C5F8]/50 transition-all duration-500 overflow-hidden">
+            <div
+              class="absolute inset-0 bg-gradient-to-br from-[#54C5F8]/10 to-transparent opacity-0 group-hover:opacity-100 transition-opacity">
+            </div>
+            <div class="relative z-10">
+              <div class="flex items-start gap-6 mb-6">
+                <div
+                  class="w-16 h-16 rounded-2xl bg-[#54C5F8]/20 flex items-center justify-center group-hover:scale-110 transition-transform overflow-hidden">
+                  <img src="https://storage.googleapis.com/cms-storage-bucket/4fd0db61df0567c0f352.png" alt="Flutter"
+                    class="w-10 h-10 object-contain">
+                </div>
+                <div>
+                  <h3 class="text-2xl font-bold mb-2">Flutter</h3>
+                  <span
+                    class="inline-block px-3 py-1 rounded-full bg-[#54C5F8]/10 text-[#54C5F8] text-xs font-medium">Cross-Platform
+                    UI</span>
+                </div>
+              </div>
+              <p class="text-dart-muted leading-relaxed mb-6">
+                Build beautiful, natively compiled applications for mobile, web, and desktop from a single codebase. The
+                most popular Dart framework with millions of developers.
+              </p>
+              <a href="https://flutter.dev" target="_blank" rel="noopener noreferrer"
+                class="inline-flex items-center gap-2 text-[#54C5F8] font-medium hover:gap-3 transition-all">
+                Learn more
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                </svg>
+              </a>
+            </div>
+          </div>
+
+          <!-- Jaspr -->
+          <div
+            class="fade-in-element opacity-0 ecosystem-card group relative p-8 rounded-3xl bg-gradient-to-br from-white/5 to-transparent border border-white/10 hover:border-[#00D8FF]/50 transition-all duration-500 overflow-hidden"
+            style="animation-delay: 0.1s;">
+            <div
+              class="absolute inset-0 bg-gradient-to-br from-[#00D8FF]/10 to-transparent opacity-0 group-hover:opacity-100 transition-opacity">
+            </div>
+            <div class="relative z-10">
+              <div class="flex items-start gap-6 mb-6">
+                <div
+                  class="w-16 h-16 rounded-2xl bg-[#00D8FF]/20 flex items-center justify-center group-hover:scale-110 transition-transform overflow-hidden">
+                  <img src="https://raw.githubusercontent.com/schultek/jaspr/refs/heads/main/assets/logo_outline.png"
+                    alt="Jaspr" class="w-10 h-10 object-contain">
+                </div>
+                <div>
+                  <h3 class="text-2xl font-bold mb-2">Jaspr</h3>
+                  <span
+                    class="inline-block px-3 py-1 rounded-full bg-[#00D8FF]/10 text-[#00D8FF] text-xs font-medium">Web
+                    Framework</span>
+                </div>
+              </div>
+              <p class="text-dart-muted leading-relaxed mb-6">
+                Modern web framework for Dart. Build fast, SEO-friendly websites with components, SSR, and static site
+                generation. Pure Dart, no JavaScript.
+              </p>
+              <a href="https://jaspr.site" target="_blank" rel="noopener noreferrer"
+                class="inline-flex items-center gap-2 text-[#FF6B6B] font-medium hover:gap-3 transition-all">
+                Learn more
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                </svg>
+              </a>
+            </div>
+          </div>
+
+          <!-- Serverpod -->
+          <div
+            class="fade-in-element opacity-0 ecosystem-card group relative p-8 rounded-3xl bg-gradient-to-br from-white/5 to-transparent border border-white/10 hover:border-[#6366F1]/50 transition-all duration-500 overflow-hidden"
+            style="animation-delay: 0.2s;">
+            <div
+              class="absolute inset-0 bg-gradient-to-br from-[#6366F1]/10 to-transparent opacity-0 group-hover:opacity-100 transition-opacity">
+            </div>
+            <div class="relative z-10">
+              <div class="flex items-start gap-6 mb-6">
+                <div
+                  class="w-16 h-16 rounded-2xl bg-[#6366F1]/20 flex items-center justify-center group-hover:scale-110 transition-transform overflow-hidden">
+                  <img
+                    src="https://serverpod.gallerycdn.vsassets.io/extensions/serverpod/serverpod/1.2.5/1758536651679/Microsoft.VisualStudio.Services.Icons.Default"
+                    alt="Serverpod" class="w-10 h-10 object-contain">
+                </div>
+                <div>
+                  <h3 class="text-2xl font-bold mb-2">Serverpod</h3>
+                  <span
+                    class="inline-block px-3 py-1 rounded-full bg-[#6366F1]/10 text-[#6366F1] text-xs font-medium">Backend
+                    Framework</span>
+                </div>
+              </div>
+              <p class="text-dart-muted leading-relaxed mb-6">
+                The missing server for Flutter. Scalable backend with automatic API generation, database ORM,
+                authentication, and real-time communication built-in.
+              </p>
+              <a href="https://serverpod.dev" target="_blank" rel="noopener noreferrer"
+                class="inline-flex items-center gap-2 text-[#4ECDC4] font-medium hover:gap-3 transition-all">
+                Learn more
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                </svg>
+              </a>
+            </div>
+          </div>
+
+          <!-- Dart Frog -->
+          <div
+            class="fade-in-element opacity-0 ecosystem-card group relative p-8 rounded-3xl bg-gradient-to-br from-white/5 to-transparent border border-white/10 hover:border-[#10B981]/50 transition-all duration-500 overflow-hidden"
+            style="animation-delay: 0.3s;">
+            <div
+              class="absolute inset-0 bg-gradient-to-br from-[#10B981]/10 to-transparent opacity-0 group-hover:opacity-100 transition-opacity">
+            </div>
+            <div class="relative z-10">
+              <div class="flex items-start gap-6 mb-6">
+                <div
+                  class="w-16 h-16 rounded-2xl bg-[#10B981]/20 flex items-center justify-center group-hover:scale-110 transition-transform overflow-hidden">
+                  <img src="https://pub.dev/packages/dart_frog/versions/1.2.6/gen-res/gen/190x190/assets/logo.webp"
+                    alt="Dart Frog" class="w-10 h-10 object-contain">
+                </div>
+                <div>
+                  <h3 class="text-2xl font-bold mb-2">Dart Frog</h3>
+                  <span
+                    class="inline-block px-3 py-1 rounded-full bg-[#10B981]/10 text-[#10B981] text-xs font-medium">Backend
+                    APIs</span>
+                </div>
+              </div>
+              <p class="text-dart-muted leading-relaxed mb-6">
+                Build fast, minimalist backend APIs with file-based routing. Perfect for serverless deployments and edge
+                computing.
+              </p>
+              <a href="https://dartfrog.vgv.dev" target="_blank" rel="noopener noreferrer"
+                class="inline-flex items-center gap-2 text-[#A0E7E5] font-medium hover:gap-3 transition-all">
+                Learn more
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Dart for Web Section -->
+    <section id="dart-web"
+      class="py-32 relative bg-gradient-to-b from-dart-dark via-dart-darker to-dart-dark overflow-hidden">
+      <!-- Background Effects -->
+      <div class="absolute inset-0 pointer-events-none">
+        <div
+          class="absolute top-1/2 left-0 -translate-y-1/2 w-[500px] h-[500px] bg-dart-blue/10 rounded-full blur-[120px]">
+        </div>
+        <div
+          class="absolute top-1/2 right-0 -translate-y-1/2 w-[400px] h-[400px] bg-dart-cyan/10 rounded-full blur-[100px]">
+        </div>
+      </div>
+
+      <div class="relative z-10 max-w-7xl mx-auto px-6">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-20 items-center">
+
+          <!-- Left Column: Code Window -->
+          <div class="fade-in-element opacity-0">
+            <div class="relative">
+              <!-- Glow -->
+              <div
+                class="absolute -inset-4 bg-gradient-to-r from-dart-blue/30 to-dart-cyan/30 rounded-3xl blur-2xl opacity-50">
+              </div>
+
+              <!-- Code Window -->
+              <div class="relative rounded-2xl overflow-hidden border border-white/10 bg-[#0d1117] shadow-2xl">
+                <!-- Header Bar -->
+                <div class="flex items-center justify-between px-4 py-3 bg-[#161b22] border-b border-white/5">
+                  <div class="flex items-center gap-2">
+                    <span class="w-3 h-3 rounded-full bg-[#ff5f57]"></span>
+                    <span class="w-3 h-3 rounded-full bg-[#febc2e]"></span>
+                    <span class="w-3 h-3 rounded-full bg-[#28c840]"></span>
+                  </div>
+                  <div class="flex items-center gap-2">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/c/c6/Dart_logo.png" alt="Dart"
+                      class="w-4 h-4">
+                    <span class="text-xs text-dart-muted font-mono">main.dart</span>
+                  </div>
+                  <div class="w-12"></div>
+                </div>
+
+                <!-- Code -->
+                <div class="p-6">
+                  <pre class="font-mono text-sm md:text-base leading-relaxed"><code><span class="text-[#ff7b72]">import</span> <span class="text-[#a5d6ff]">'package:web/web.dart'</span><span class="text-white">;</span>
+
+<span class="text-[#ff7b72]">void</span> <span class="text-[#d2a8ff]">main</span><span class="text-white">() {</span>
+  <span class="text-[#8b949e]">// Direct DOM manipulation in Dart!</span>
+  <span class="text-[#ff7b72]">final</span> <span class="text-white">button = document</span>
+      <span class="text-white">.</span><span class="text-[#d2a8ff]">querySelector</span><span class="text-white">(</span><span class="text-[#a5d6ff]">'#myButton'</span><span class="text-white">);</span>
+
+  <span class="text-white">button?.</span><span class="text-[#d2a8ff]">onClick</span><span class="text-white">.</span><span class="text-[#d2a8ff]">listen</span><span class="text-white">((</span><span class="text-[#ffa657]">_</span><span class="text-white">) {</span>
+    <span class="text-white">window.</span><span class="text-[#d2a8ff]">alert</span><span class="text-white">(</span><span class="text-[#a5d6ff]">'Hello from Dart!'</span><span class="text-white">);</span>
+  <span class="text-white">});</span>
+<span class="text-white">}</span></code></pre>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: Content -->
+          <div>
+            <span
+              class="fade-in-element opacity-0 inline-flex items-center gap-2 px-4 py-2 rounded-full bg-dart-blue/10 border border-dart-blue/30 text-dart-cyan text-sm font-medium mb-6">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                  d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9m-9 9a9 9 0 019-9" />
+              </svg>
+              The Origin Story
+            </span>
+
+            <h2 class="fade-in-element opacity-0 text-3xl md:text-4xl lg:text-5xl font-bold mb-6 leading-tight">
+              <span class="bg-gradient-to-r from-dart-blue to-dart-cyan bg-clip-text text-transparent">Dart for
+                Web</span>
+            </h2>
+
+            <p class="fade-in-element opacity-0 text-lg text-dart-muted mb-8 leading-relaxed">
+              Dart was originally created for the web! Build powerful web applications using just HTML, CSS, and Dart —
+              no
+              JavaScript needed.
+            </p>
+
+            <!-- Feature List -->
+            <div class="space-y-5 mb-10">
+              <div class="fade-in-element opacity-0 flex items-start gap-4">
+                <div
+                  class="w-10 h-10 rounded-xl bg-gradient-to-br from-dart-blue to-dart-cyan flex items-center justify-center flex-shrink-0 mt-0.5">
+                  <svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                      d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4" />
+                  </svg>
+                </div>
+                <div>
+                  <h4 class="font-semibold text-white mb-1">Direct DOM Access</h4>
+                  <p class="text-dart-muted text-sm"><code
+                      class="text-dart-cyan bg-dart-cyan/10 px-1.5 py-0.5 rounded">package:web</code> for full DOM
+                    control
+                  </p>
+                </div>
+              </div>
+
+              <div class="fade-in-element opacity-0 flex items-start gap-4">
+                <div
+                  class="w-10 h-10 rounded-xl bg-gradient-to-br from-dart-blue to-dart-cyan flex items-center justify-center flex-shrink-0 mt-0.5">
+                  <svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                      d="M13 10V3L4 14h7v7l9-11h-7z" />
+                  </svg>
+                </div>
+                <div>
+                  <h4 class="font-semibold text-white mb-1">Compiles to JavaScript</h4>
+                  <p class="text-dart-muted text-sm">Optimized output for production</p>
+                </div>
+              </div>
+
+              <div class="fade-in-element opacity-0 flex items-start gap-4">
+                <div
+                  class="w-10 h-10 rounded-xl bg-gradient-to-br from-dart-blue to-dart-cyan flex items-center justify-center flex-shrink-0 mt-0.5">
+                  <svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                      d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15" />
+                  </svg>
+                </div>
+                <div>
+                  <h4 class="font-semibold text-white mb-1">Hot Reload</h4>
+                  <p class="text-dart-muted text-sm"><code
+                      class="text-dart-cyan bg-dart-cyan/10 px-1.5 py-0.5 rounded">webdev serve</code> for instant
+                    feedback</p>
+                </div>
+              </div>
+
+              <div class="fade-in-element opacity-0 flex items-start gap-4">
+                <div
+                  class="w-10 h-10 rounded-xl bg-gradient-to-br from-dart-blue to-dart-cyan flex items-center justify-center flex-shrink-0 mt-0.5">
+                  <svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                      d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+                  </svg>
+                </div>
+                <div>
+                  <h4 class="font-semibold text-white mb-1">Full Type Safety</h4>
+                  <p class="text-dart-muted text-sm">Sound null safety in the browser</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- CTA -->
+            <a href="https://dart.dev/web" target="_blank" rel="noopener noreferrer"
+              class="fade-in-element opacity-0 inline-flex items-center gap-3 px-6 py-3 rounded-xl bg-gradient-to-r from-dart-blue to-dart-cyan text-white font-semibold hover:shadow-xl hover:shadow-dart-blue/30 transition-all hover:scale-105 group">
+              Start Building for Web
+              <svg class="w-5 h-5 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor"
+                viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Type Safety Section -->
+    <section id="type-safety" class="py-32 relative overflow-hidden">
+      <!-- Background Effects -->
+      <div class="absolute inset-0 pointer-events-none">
+        <div
+          class="absolute top-0 right-0 w-[600px] h-[600px] bg-gradient-to-bl from-[#10B981]/10 to-transparent rounded-full blur-[100px]">
+        </div>
+        <div
+          class="absolute bottom-0 left-0 w-[500px] h-[500px] bg-gradient-to-tr from-dart-blue/10 to-transparent rounded-full blur-[80px]">
+        </div>
+      </div>
+
+      <div class="relative z-10 max-w-7xl mx-auto px-6">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-20 items-center">
+
+          <!-- Left Column: Content -->
+          <div class="order-2 lg:order-1">
+            <span
+              class="fade-in-element opacity-0 inline-flex items-center gap-2 px-4 py-2 rounded-full bg-[#10B981]/10 border border-[#10B981]/30 text-[#10B981] text-sm font-medium mb-6">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                  d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+              </svg>
+              Sound Type Safety
+            </span>
+
+            <h2 class="fade-in-element opacity-0 text-3xl md:text-4xl lg:text-5xl font-bold mb-6 leading-tight">
+              Catch Bugs <span class="bg-gradient-to-r from-[#10B981] to-dart-cyan bg-clip-text text-transparent">Before
+                Runtime</span>
+            </h2>
+
+            <p class="fade-in-element opacity-0 text-lg text-dart-muted mb-8 leading-relaxed">
+              Dart's sound type system catches errors at compile time, not when your users find them. With sound null
+              safety, say goodbye to null reference exceptions forever.
+            </p>
+
+            <!-- Feature List -->
+            <div class="space-y-5 mb-10">
+              <div class="fade-in-element opacity-0 flex items-start gap-4">
+                <div
+                  class="w-10 h-10 rounded-xl bg-gradient-to-br from-[#10B981] to-[#059669] flex items-center justify-center flex-shrink-0 mt-0.5">
+                  <svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                  </svg>
+                </div>
+                <div>
+                  <h4 class="font-semibold text-white mb-1">Sound Null Safety</h4>
+                  <p class="text-dart-muted text-sm">Variables are non-nullable by default. The compiler enforces null
+                    checks.</p>
+                </div>
+              </div>
+
+              <div class="fade-in-element opacity-0 flex items-start gap-4">
+                <div
+                  class="w-10 h-10 rounded-xl bg-gradient-to-br from-[#10B981] to-[#059669] flex items-center justify-center flex-shrink-0 mt-0.5">
+                  <svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                      d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2" />
+                  </svg>
+                </div>
+                <div>
+                  <h4 class="font-semibold text-white mb-1">Strong Type Inference</h4>
+                  <p class="text-dart-muted text-sm">Write concise code with <code
+                      class="text-[#10B981] bg-[#10B981]/10 px-1.5 py-0.5 rounded">var</code> and <code
+                      class="text-[#10B981] bg-[#10B981]/10 px-1.5 py-0.5 rounded">final</code> — types are inferred
+                    automatically.</p>
+                </div>
+              </div>
+
+              <div class="fade-in-element opacity-0 flex items-start gap-4">
+                <div
+                  class="w-10 h-10 rounded-xl bg-gradient-to-br from-[#10B981] to-[#059669] flex items-center justify-center flex-shrink-0 mt-0.5">
+                  <svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                      d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z" />
+                  </svg>
+                </div>
+                <div>
+                  <h4 class="font-semibold text-white mb-1">Compile-Time Guarantees</h4>
+                  <p class="text-dart-muted text-sm">If it compiles, it runs safely. No runtime type errors in
+                    production.
+                  </p>
+                </div>
+              </div>
+
+              <div class="fade-in-element opacity-0 flex items-start gap-4">
+                <div
+                  class="w-10 h-10 rounded-xl bg-gradient-to-br from-[#10B981] to-[#059669] flex items-center justify-center flex-shrink-0 mt-0.5">
+                  <svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                      d="M13 10V3L4 14h7v7l9-11h-7z" />
+                  </svg>
+                </div>
+                <div>
+                  <h4 class="font-semibold text-white mb-1">Type Promotion</h4>
+                  <p class="text-dart-muted text-sm">Smart flow analysis automatically narrows types after null checks.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <!-- CTA -->
+            <a href="https://dart.dev/null-safety" target="_blank" rel="noopener noreferrer"
+              class="fade-in-element opacity-0 inline-flex items-center gap-3 px-6 py-3 rounded-xl bg-gradient-to-r from-[#10B981] to-[#059669] text-white font-semibold hover:shadow-xl hover:shadow-[#10B981]/30 transition-all hover:scale-105 group">
+              Learn About Null Safety
+              <svg class="w-5 h-5 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor"
+                viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+              </svg>
+            </a>
+          </div>
+
+          <!-- Right Column: Code Window -->
+          <div class="fade-in-element opacity-0 order-1 lg:order-2">
+            <div class="relative">
+              <!-- Glow -->
+              <div
+                class="absolute -inset-4 bg-gradient-to-r from-[#10B981]/30 to-dart-cyan/30 rounded-3xl blur-2xl opacity-50">
+              </div>
+
+              <!-- Code Window -->
+              <div class="relative rounded-2xl overflow-hidden border border-white/10 bg-[#0d1117] shadow-2xl">
+                <!-- Header Bar -->
+                <div class="flex items-center justify-between px-4 py-3 bg-[#161b22] border-b border-white/5">
+                  <div class="flex items-center gap-2">
+                    <span class="w-3 h-3 rounded-full bg-[#ff5f57]"></span>
+                    <span class="w-3 h-3 rounded-full bg-[#febc2e]"></span>
+                    <span class="w-3 h-3 rounded-full bg-[#28c840]"></span>
+                  </div>
+                  <div class="flex items-center gap-2">
+                    <svg class="w-4 h-4 text-[#10B981]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                        d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+                    </svg>
+                    <span class="text-xs text-dart-muted font-mono">null_safety.dart</span>
+                  </div>
+                  <div class="w-12"></div>
+                </div>
+
+                <!-- Code -->
+                <div class="p-6">
+                  <pre class="font-mono text-sm md:text-base leading-relaxed"><code><span class="text-[#8b949e]">// ✅ Non-nullable by default</span>
+<span class="text-[#ff7b72]">String</span> <span class="text-white">name =</span> <span class="text-[#a5d6ff]">'Dart'</span><span class="text-white">;</span>
+
+<span class="text-[#8b949e]">// ✅ Nullable with ?</span>
+<span class="text-[#ff7b72]">int</span><span class="text-[#ffa657]">?</span> <span class="text-white">age;</span>  <span class="text-[#8b949e]">// Can be null</span>
+
+<span class="text-[#8b949e]">// ✅ Safe null handling</span>
+<span class="text-[#ff7b72]">void</span> <span class="text-[#d2a8ff]">greet</span><span class="text-white">(</span><span class="text-[#ff7b72]">String</span><span class="text-[#ffa657]">?</span> <span class="text-white">user) {</span>
+  <span class="text-[#8b949e]">// Type promotion after null check!</span>
+  <span class="text-[#ff7b72]">if</span> <span class="text-white">(user != </span><span class="text-[#ff7b72]">null</span><span class="text-white">) {</span>
+    <span class="text-[#d2a8ff]">print</span><span class="text-white">(user.</span><span class="text-[#d2a8ff]">toUpperCase</span><span class="text-white">());</span>
+  <span class="text-white">}</span>
+  
+  <span class="text-[#8b949e]">// Or use null-aware operators</span>
+  <span class="text-[#d2a8ff]">print</span><span class="text-white">(user?.</span><span class="text-[#d2a8ff]">length</span> <span class="text-white">??</span> <span class="text-[#79c0ff]">0</span><span class="text-white">);</span>
+<span class="text-white">}</span></code></pre>
+                </div>
+
+                <!-- Status Bar -->
+                <div
+                  class="flex items-center justify-between px-4 py-2 bg-[#161b22] border-t border-white/5 text-xs text-dart-muted">
+                  <div class="flex items-center gap-2">
+                    <span class="w-2 h-2 rounded-full bg-[#10B981]"></span>
+                    <span>No issues found</span>
+                  </div>
+                  <span>Dart 3.0+</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Dot Shorthands Section -->
+    <section id="dot-shorthands"
+      class="py-32 relative bg-gradient-to-b from-dart-darker via-dart-dark to-dart-darker overflow-hidden">
+      <!-- Background Effects -->
+      <div class="absolute inset-0 pointer-events-none">
+        <div class="absolute top-1/3 right-1/4 w-[500px] h-[500px] bg-[#F59E0B]/10 rounded-full blur-[120px]"></div>
+        <div class="absolute bottom-1/3 left-1/4 w-[400px] h-[400px] bg-[#EF4444]/8 rounded-full blur-[100px]"></div>
+      </div>
+
+      <div class="container mx-auto px-4 sm:px-6 relative z-10 overflow-hidden">
+        <!-- Section Header -->
+        <div class="text-center max-w-3xl mx-auto mb-20">
+          <div
+            class="fade-in-element opacity-0 inline-flex items-center gap-2 px-4 py-2 rounded-full bg-[#F59E0B]/10 border border-[#F59E0B]/20 text-[#F59E0B] text-sm font-medium mb-6">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z" />
+            </svg>
+            Dart 3.10+ Feature
+          </div>
+          <h2 class="fade-in-element opacity-0 text-4xl md:text-5xl font-bold mb-6">
+            <span class="text-white">Dot</span>
+            <span class="bg-gradient-to-r from-[#F59E0B] to-[#EF4444] bg-clip-text text-transparent">Shorthands</span>
+          </h2>
+          <p class="fade-in-element opacity-0 text-xl text-dart-muted leading-relaxed">
+            Write cleaner, more concise code with static member shortcuts. Skip the class name when the type is known!
+          </p>
+        </div>
+
+        <!-- Main Content Grid -->
+        <div class="grid lg:grid-cols-2 gap-8 lg:gap-12 items-start max-w-6xl mx-auto">
+
+          <!-- Left: Benefits & Examples List -->
+          <div class="space-y-8">
+            <!-- Enum Shorthand -->
+            <div
+              class="fade-in-element opacity-0 group p-6 rounded-2xl bg-white/5 border border-white/10 hover:border-[#F59E0B]/30 transition-all duration-300">
+              <div class="flex items-start gap-4">
+                <div
+                  class="w-12 h-12 rounded-xl bg-gradient-to-br from-[#F59E0B] to-[#D97706] flex items-center justify-center flex-shrink-0">
+                  <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                      d="M4 6h16M4 10h16M4 14h16M4 18h16" />
+                  </svg>
+                </div>
+                <div>
+                  <h3 class="font-bold text-lg text-white mb-2">Enum Values</h3>
+                  <p class="text-dart-muted text-sm mb-3">Access enum values without repeating the enum name.</p>
+                  <div class="font-mono text-sm bg-black/30 rounded-lg p-3 border border-white/5">
+                    <div class="text-[#8b949e]">// Before: Color color = Color.blue;</div>
+                    <div><span class="text-[#ff7b72]">Color</span> <span class="text-white">color =</span> <span
+                        class="text-[#F59E0B]">.blue</span><span class="text-white">;</span></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Constructor Shorthand -->
+            <div
+              class="fade-in-element opacity-0 group p-6 rounded-2xl bg-white/5 border border-white/10 hover:border-[#F59E0B]/30 transition-all duration-300">
+              <div class="flex items-start gap-4">
+                <div
+                  class="w-12 h-12 rounded-xl bg-gradient-to-br from-[#EF4444] to-[#DC2626] flex items-center justify-center flex-shrink-0">
+                  <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                      d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10" />
+                  </svg>
+                </div>
+                <div>
+                  <h3 class="font-bold text-lg text-white mb-2">Named Constructors</h3>
+                  <p class="text-dart-muted text-sm mb-3">Use named constructors with just a dot prefix.</p>
+                  <div class="font-mono text-sm bg-black/30 rounded-lg p-3 border border-white/5">
+                    <div class="text-[#8b949e]">// Before: Duration.zero</div>
+                    <div><span class="text-[#ff7b72]">Duration</span> <span class="text-white">wait =</span> <span
+                        class="text-[#F59E0B]">.zero</span><span class="text-white">;</span></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Static Const Shorthand -->
+            <div
+              class="fade-in-element opacity-0 group p-6 rounded-2xl bg-white/5 border border-white/10 hover:border-[#F59E0B]/30 transition-all duration-300">
+              <div class="flex items-start gap-4">
+                <div
+                  class="w-12 h-12 rounded-xl bg-gradient-to-br from-[#8B5CF6] to-[#7C3AED] flex items-center justify-center flex-shrink-0">
+                  <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                      d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z" />
+                  </svg>
+                </div>
+                <div>
+                  <h3 class="font-bold text-lg text-white mb-2">Static Constants</h3>
+                  <p class="text-dart-muted text-sm mb-3">Reference static const values concisely.</p>
+                  <div class="font-mono text-sm bg-black/30 rounded-lg p-3 border border-white/5">
+                    <div class="text-[#8b949e]">// Before: EdgeInsets.zero</div>
+                    <div><span class="text-[#ff7b72]">EdgeInsets</span> <span class="text-white">padding =</span> <span
+                        class="text-[#F59E0B]">.zero</span><span class="text-white">;</span></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Code Window with Full Example -->
+          <div class="fade-in-element opacity-0">
+            <!-- Code Window -->
+            <div class="relative rounded-2xl overflow-hidden border border-white/10 bg-[#0d1117] shadow-2xl max-w-full">
+              <!-- Header Bar -->
+              <div class="flex items-center justify-between px-4 py-3 bg-[#161b22] border-b border-white/5">
+                <div class="flex items-center gap-2">
+                  <span class="w-3 h-3 rounded-full bg-[#ff5f57]"></span>
+                  <span class="w-3 h-3 rounded-full bg-[#febc2e]"></span>
+                  <span class="w-3 h-3 rounded-full bg-[#28c840]"></span>
+                </div>
+                <div class="flex items-center gap-2">
+                  <svg class="w-4 h-4 text-[#F59E0B]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                      d="M13 10V3L4 14h7v7l9-11h-7z" />
+                  </svg>
+                  <span class="text-xs text-dart-muted font-mono">dot_shorthands.dart</span>
+                </div>
+                <div class="w-12"></div>
+              </div>
+
+              <!-- Code -->
+              <div class="p-4 sm:p-6 overflow-x-auto">
+                <pre
+                  class="font-mono text-xs sm:text-sm md:text-base leading-relaxed whitespace-pre-wrap"><code><span class="text-[#8b949e]">// Define an enum</span>
+<span class="text-[#ff7b72]">enum</span> <span class="text-[#ffa657]">Status</span> <span class="text-white">{ pending, active, completed }</span>
+
+<span class="text-[#ff7b72]">void</span> <span class="text-[#d2a8ff]">main</span><span class="text-white">() {</span>
+  <span class="text-[#8b949e]">// ✨ Enum shorthand</span>
+  <span class="text-[#ffa657]">Status</span> <span class="text-white">status =</span> <span class="text-[#F59E0B]">.pending</span><span class="text-white">;</span>
+  
+  <span class="text-[#8b949e]">// ✨ Works in switch expressions</span>
+  <span class="text-[#ff7b72]">var</span> <span class="text-white">message =</span> <span class="text-[#ff7b72]">switch</span> <span class="text-white">(status) {</span>
+    <span class="text-[#F59E0B]">.pending</span> <span class="text-white">=></span> <span class="text-[#a5d6ff]">'Waiting...'</span><span class="text-white">,</span>
+    <span class="text-[#F59E0B]">.active</span> <span class="text-white">=></span> <span class="text-[#a5d6ff]">'Running!'</span><span class="text-white">,</span>
+    <span class="text-[#F59E0B]">.completed</span> <span class="text-white">=></span> <span class="text-[#a5d6ff]">'Done ✓'</span><span class="text-white">,</span>
+  <span class="text-white">};</span>
+  
+  <span class="text-[#8b949e]">// ✨ Function parameters</span>
+  <span class="text-[#d2a8ff]">setStatus</span><span class="text-white">(</span><span class="text-[#F59E0B]">.active</span><span class="text-white">);</span>
+  
+  <span class="text-[#8b949e]">// ✨ List literals</span>
+  <span class="text-[#ff7b72]">List</span><span class="text-white"><</span><span class="text-[#ffa657]">Status</span><span class="text-white">> items = [</span><span class="text-[#F59E0B]">.pending</span><span class="text-white">,</span> <span class="text-[#F59E0B]">.active</span><span class="text-white">];</span>
+<span class="text-white">}</span>
+
+<span class="text-[#ff7b72]">void</span> <span class="text-[#d2a8ff]">setStatus</span><span class="text-white">(</span><span class="text-[#ffa657]">Status</span> <span class="text-white">s) =></span> <span class="text-[#d2a8ff]">print</span><span class="text-white">(s);</span></code></pre>
+              </div>
+
+              <!-- Status Bar -->
+              <div
+                class="flex items-center justify-between px-4 py-2 bg-[#161b22] border-t border-white/5 text-xs text-dart-muted">
+                <div class="flex items-center gap-2">
+                  <span class="w-2 h-2 rounded-full bg-[#F59E0B]"></span>
+                  <span>Dart 3.10+ Required</span>
+                </div>
+                <span>Static Member Shorthand</span>
+              </div>
+            </div>
+
+            <!-- Benefit Tags -->
+            <div class="mt-6 flex flex-wrap gap-3 justify-center">
+              <div class="px-4 py-2 rounded-full bg-[#F59E0B]/10 border border-[#F59E0B]/20">
+                <span class="text-[#F59E0B] text-sm font-medium">🚀 Less Boilerplate</span>
+              </div>
+              <div class="px-4 py-2 rounded-full bg-[#EF4444]/10 border border-[#EF4444]/20">
+                <span class="text-[#EF4444] text-sm font-medium">✨ Cleaner Syntax</span>
+              </div>
+              <div class="px-4 py-2 rounded-full bg-[#8B5CF6]/10 border border-[#8B5CF6]/20">
+                <span class="text-[#8B5CF6] text-sm font-medium">🎯 Type-Safe</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Works With Section -->
+        <div class="mt-20 text-center">
+          <h3 class="fade-in-element opacity-0 text-lg font-medium text-dart-muted mb-8">Works seamlessly with</h3>
+          <div class="fade-in-element opacity-0 flex flex-wrap justify-center gap-6">
+            <div class="px-6 py-3 rounded-xl bg-white/5 border border-white/10">
+              <span class="text-white font-medium">Enums</span>
+            </div>
+            <div class="px-6 py-3 rounded-xl bg-white/5 border border-white/10">
+              <span class="text-white font-medium">Static Constants</span>
+            </div>
+            <div class="px-6 py-3 rounded-xl bg-white/5 border border-white/10">
+              <span class="text-white font-medium">Named Constructors</span>
+            </div>
+            <div class="px-6 py-3 rounded-xl bg-white/5 border border-white/10">
+              <span class="text-white font-medium">Factory Constructors</span>
+            </div>
+            <div class="px-6 py-3 rounded-xl bg-white/5 border border-white/10">
+              <span class="text-white font-medium">Switch Expressions</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Dart Compilation Section -->
+    <section id="compilation"
+      class="py-32 relative bg-gradient-to-b from-dart-dark via-dart-darker to-dart-dark overflow-hidden">
+      <!-- Background Effects -->
+      <div class="absolute inset-0 pointer-events-none">
+        <div class="absolute top-1/4 left-1/4 w-[400px] h-[400px] bg-dart-blue/10 rounded-full blur-[100px]"></div>
+        <div class="absolute bottom-1/4 right-1/4 w-[400px] h-[400px] bg-[#8B5CF6]/10 rounded-full blur-[100px]"></div>
+      </div>
+
+      <div class="relative z-10 max-w-7xl mx-auto px-6">
+        <!-- Header -->
+        <div class="text-center mb-16">
+          <span
+            class="fade-in-element opacity-0 inline-flex items-center gap-2 px-4 py-2 rounded-full bg-[#8B5CF6]/10 border border-[#8B5CF6]/30 text-[#A78BFA] text-sm font-medium mb-6">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                d="M8 9l3 3-3 3m5 0h3M5 20h14a2 2 0 002-2V6a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
+            </svg>
+            Compile Anywhere
+          </span>
+          <h2 class="fade-in-element opacity-0 text-4xl md:text-5xl lg:text-6xl font-bold mb-6">
+            One Language, <span class="bg-gradient-to-r from-[#8B5CF6] to-[#EC4899] bg-clip-text text-transparent">Every
+              Platform</span>
+          </h2>
+          <p class="fade-in-element opacity-0 max-w-3xl mx-auto text-xl text-dart-muted">
+            Dart compiles to native code, JavaScript, and WebAssembly — delivering optimal performance on every target.
+          </p>
+        </div>
+
+        <!-- Compilation Flow Diagram -->
+        <div class="fade-in-element opacity-0 relative max-w-5xl mx-auto mb-16">
+          <div class="flex flex-col items-center">
+            <!-- Source -->
+            <div
+              class="flex items-center gap-4 p-6 rounded-2xl bg-gradient-to-r from-dart-blue/20 to-dart-cyan/20 border border-dart-blue/30 mb-8">
+              <img src="https://upload.wikimedia.org/wikipedia/commons/c/c6/Dart_logo.png" alt="Dart" class="w-12 h-12">
+              <div>
+                <div class="font-bold text-xl text-white">Dart Source Code</div>
+                <div class="text-dart-muted text-sm">Write once with full type safety</div>
+              </div>
+            </div>
+
+            <!-- Arrow -->
+            <div class="w-px h-12 bg-gradient-to-b from-dart-blue to-[#8B5CF6] mb-4"></div>
+            <svg class="w-6 h-6 text-[#8B5CF6] mb-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3" />
+            </svg>
+
+            <!-- Compilation Targets Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 w-full">
+              <!-- Native AOT -->
+              <div
+                class="group p-6 rounded-2xl bg-white/5 border border-white/10 hover:border-[#F97316]/50 transition-all duration-300 hover:-translate-y-1">
+                <div
+                  class="w-14 h-14 rounded-xl bg-gradient-to-br from-[#F97316] to-[#EA580C] flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
+                  <svg class="w-7 h-7 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                      d="M9 3v2m6-2v2M9 19v2m6-2v2M5 9H3m2 6H3m18-6h-2m2 6h-2M7 19h10a2 2 0 002-2V7a2 2 0 00-2-2H7a2 2 0 00-2 2v10a2 2 0 002 2zM9 9h6v6H9V9z" />
+                  </svg>
+                </div>
+                <h3 class="font-bold text-lg mb-2 text-white">Native AOT</h3>
+                <p class="text-dart-muted text-sm mb-3">Ahead-of-time compiled machine code</p>
+                <div class="flex flex-wrap gap-1">
+                  <span class="px-2 py-1 rounded-full bg-[#F97316]/10 text-[#F97316] text-xs">iOS</span>
+                  <span class="px-2 py-1 rounded-full bg-[#F97316]/10 text-[#F97316] text-xs">Android</span>
+                  <span class="px-2 py-1 rounded-full bg-[#F97316]/10 text-[#F97316] text-xs">Desktop</span>
+                </div>
+              </div>
+
+              <!-- JavaScript -->
+              <div
+                class="group p-6 rounded-2xl bg-white/5 border border-white/10 hover:border-[#FACC15]/50 transition-all duration-300 hover:-translate-y-1">
+                <div
+                  class="w-14 h-14 rounded-xl bg-gradient-to-br from-[#FACC15] to-[#EAB308] flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
+                  <svg class="w-7 h-7 text-black" viewBox="0 0 24 24" fill="currentColor">
+                    <path
+                      d="M0 0h24v24H0V0zm22.034 18.276c-.175-1.095-.888-2.015-3.003-2.873-.736-.345-1.554-.585-1.797-1.14-.091-.33-.105-.51-.046-.705.15-.646.915-.84 1.515-.66.39.12.75.42.976.9 1.034-.676 1.034-.676 1.755-1.125-.27-.42-.404-.601-.586-.78-.63-.705-1.469-1.065-2.834-1.034l-.705.089c-.676.165-1.32.525-1.71 1.005-1.14 1.291-.811 3.541.569 4.471 1.365 1.02 3.361 1.244 3.616 2.205.24 1.17-.87 1.545-1.966 1.41-.811-.18-1.26-.586-1.755-1.336l-1.83 1.051c.21.48.45.689.81 1.109 1.74 1.756 6.09 1.666 6.871-1.004.029-.09.24-.705.074-1.65l.046.067zm-8.983-7.245h-2.248c0 1.938-.009 3.864-.009 5.805 0 1.232.063 2.363-.138 2.711-.33.689-1.18.601-1.566.48-.396-.196-.597-.466-.83-.855-.063-.105-.11-.196-.127-.196l-1.825 1.125c.305.63.75 1.172 1.324 1.517.855.51 2.004.675 3.207.405.783-.226 1.458-.691 1.811-1.411.51-.93.402-2.07.397-3.346.012-2.054 0-4.109 0-6.179l.004-.056z" />
+                  </svg>
+                </div>
+                <h3 class="font-bold text-lg mb-2 text-white">JavaScript</h3>
+                <p class="text-dart-muted text-sm mb-3">Optimized JS with dart2js compiler</p>
+                <div class="flex flex-wrap gap-1">
+                  <span class="px-2 py-1 rounded-full bg-[#FACC15]/10 text-[#FACC15] text-xs">Web Apps</span>
+                  <span class="px-2 py-1 rounded-full bg-[#FACC15]/10 text-[#FACC15] text-xs">Node.js</span>
+                </div>
+              </div>
+
+              <!-- WebAssembly -->
+              <div
+                class="group p-6 rounded-2xl bg-white/5 border border-white/10 hover:border-[#8B5CF6]/50 transition-all duration-300 hover:-translate-y-1">
+                <div
+                  class="w-14 h-14 rounded-xl bg-gradient-to-br from-[#654FF0] to-[#7C3AED] flex items-center justify-center mb-4 group-hover:scale-110 transition-transform overflow-hidden">
+                  <img
+                    src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/WebAssembly_Logo.svg/2048px-WebAssembly_Logo.svg.png"
+                    alt="WebAssembly Logo" class="w-8 h-8 object-contain m-auto">
+                </div>
+                <h3 class="font-bold text-lg mb-2 text-white">WebAssembly</h3>
+                <p class="text-dart-muted text-sm mb-3">Near-native performance in browsers</p>
+                <div class="flex flex-wrap gap-1">
+                  <span class="px-2 py-1 rounded-full bg-[#8B5CF6]/10 text-[#8B5CF6] text-xs">Flutter Web</span>
+                  <span class="px-2 py-1 rounded-full bg-[#8B5CF6]/10 text-[#8B5CF6] text-xs">Dart 3.0+</span>
+                </div>
+              </div>
+
+              <!-- JIT Development -->
+              <div
+                class="group p-6 rounded-2xl bg-white/5 border border-white/10 hover:border-dart-cyan/50 transition-all duration-300 hover:-translate-y-1">
+                <div
+                  class="w-14 h-14 rounded-xl bg-gradient-to-br from-dart-blue to-dart-cyan flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
+                  <svg class="w-7 h-7 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                      d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15" />
+                  </svg>
+                </div>
+                <h3 class="font-bold text-lg mb-2 text-white">JIT Development</h3>
+                <p class="text-dart-muted text-sm mb-3">Sub-second hot reload for rapid iteration</p>
+                <div class="flex flex-wrap gap-1">
+                  <span class="px-2 py-1 rounded-full bg-dart-cyan/10 text-dart-cyan text-xs">Hot Reload</span>
+                  <span class="px-2 py-1 rounded-full bg-dart-cyan/10 text-dart-cyan text-xs">Debug</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Command Examples -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-4xl mx-auto">
+          <div class="fade-in-element opacity-0 p-4 rounded-xl bg-[#0d1117] border border-white/10">
+            <div class="text-xs text-dart-muted mb-2 font-mono">Compile to Native</div>
+            <code class="text-sm text-[#F97316] font-mono">dart compile exe app.dart</code>
+          </div>
+          <div class="fade-in-element opacity-0 p-4 rounded-xl bg-[#0d1117] border border-white/10">
+            <div class="text-xs text-dart-muted mb-2 font-mono">Compile to JavaScript</div>
+            <code class="text-sm text-[#FACC15] font-mono">dart compile js app.dart</code>
+          </div>
+          <div class="fade-in-element opacity-0 p-4 rounded-xl bg-[#0d1117] border border-white/10">
+            <div class="text-xs text-dart-muted mb-2 font-mono">Compile to WebAssembly</div>
+            <code class="text-sm text-[#8B5CF6] font-mono">dart compile wasm app.dart</code>
+          </div>
+        </div>
+
+        <!-- CTA -->
+        <div class="text-center mt-12">
+          <a href="https://dart.dev/tools/dart-compile" target="_blank" rel="noopener noreferrer"
+            class="fade-in-element opacity-0 inline-flex items-center gap-3 px-6 py-3 rounded-xl bg-gradient-to-r from-[#8B5CF6] to-[#EC4899] text-white font-semibold hover:shadow-xl hover:shadow-[#8B5CF6]/30 transition-all hover:scale-105 group">
+            Explore Compilation Options
+            <svg class="w-5 h-5 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor"
+              viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Language Comparison Section -->
+    <section id="comparison" class="py-32 relative overflow-hidden">
+      <!-- Background Effects -->
+      <div class="absolute inset-0 pointer-events-none">
+        <div
+          class="absolute top-0 left-1/2 -translate-x-1/2 w-[800px] h-[400px] bg-gradient-to-b from-dart-blue/10 to-transparent rounded-full blur-[100px]">
+        </div>
+      </div>
+
+      <div class="relative z-10 max-w-7xl mx-auto px-6">
+        <!-- Header -->
+        <div class="text-center mb-16">
+          <span
+            class="fade-in-element opacity-0 inline-flex items-center gap-2 px-4 py-2 rounded-full bg-[#F59E0B]/10 border border-[#F59E0B]/30 text-[#FBBF24] text-sm font-medium mb-6">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z" />
+            </svg>
+            Language Comparison
+          </span>
+          <h2 class="fade-in-element opacity-0 text-4xl md:text-5xl lg:text-6xl font-bold mb-6">
+            Why Choose <span
+              class="bg-gradient-to-r from-[#F59E0B] to-[#EF4444] bg-clip-text text-transparent">Dart?</span>
+          </h2>
+          <p class="fade-in-element opacity-0 max-w-3xl mx-auto text-xl text-dart-muted">
+            See how Dart stacks up against other popular programming languages.
+          </p>
+        </div>
+
+        <!-- Comparison Table -->
+        <div class="fade-in-element opacity-0 overflow-x-auto mb-16">
+          <table class="w-full min-w-[800px] border-collapse">
+            <thead>
+              <tr class="border-b border-white/10">
+                <th class="text-left py-4 px-4 text-dart-muted font-medium">Feature</th>
+                <th class="py-4 px-4 text-center">
+                  <div class="flex flex-col items-center gap-2">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/c/c6/Dart_logo.png" alt="Dart"
+                      class="w-8 h-8">
+                    <span class="font-bold text-dart-cyan">Dart</span>
+                  </div>
+                </th>
+                <th class="py-4 px-4 text-center">
+                  <div class="flex flex-col items-center gap-2">
+                    <svg class="w-8 h-8 text-[#F7DF1E]" viewBox="0 0 24 24" fill="currentColor">
+                      <path
+                        d="M0 0h24v24H0V0zm22.034 18.276c-.175-1.095-.888-2.015-3.003-2.873-.736-.345-1.554-.585-1.797-1.14-.091-.33-.105-.51-.046-.705.15-.646.915-.84 1.515-.66.39.12.75.42.976.9 1.034-.676 1.034-.676 1.755-1.125-.27-.42-.404-.601-.586-.78-.63-.705-1.469-1.065-2.834-1.034l-.705.089c-.676.165-1.32.525-1.71 1.005-1.14 1.291-.811 3.541.569 4.471 1.365 1.02 3.361 1.244 3.616 2.205.24 1.17-.87 1.545-1.966 1.41-.811-.18-1.26-.586-1.755-1.336l-1.83 1.051c.21.48.45.689.81 1.109 1.74 1.756 6.09 1.666 6.871-1.004.029-.09.24-.705.074-1.65l.046.067zm-8.983-7.245h-2.248c0 1.938-.009 3.864-.009 5.805 0 1.232.063 2.363-.138 2.711-.33.689-1.18.601-1.566.48-.396-.196-.597-.466-.83-.855-.063-.105-.11-.196-.127-.196l-1.825 1.125c.305.63.75 1.172 1.324 1.517.855.51 2.004.675 3.207.405.783-.226 1.458-.691 1.811-1.411.51-.93.402-2.07.397-3.346.012-2.054 0-4.109 0-6.179l.004-.056z" />
+                    </svg>
+                    <span class="font-medium text-white">JavaScript</span>
+                  </div>
+                </th>
+                <th class="py-4 px-4 text-center">
+                  <div class="flex flex-col items-center gap-2">
+                    <svg class="w-8 h-8 text-[#3178C6]" viewBox="0 0 24 24" fill="currentColor">
+                      <path
+                        d="M1.125 0C.502 0 0 .502 0 1.125v21.75C0 23.498.502 24 1.125 24h21.75c.623 0 1.125-.502 1.125-1.125V1.125C24 .502 23.498 0 22.875 0zm17.363 9.75c.612 0 1.154.037 1.627.111a6.38 6.38 0 0 1 1.306.34v2.458a3.95 3.95 0 0 0-.643-.361 5.093 5.093 0 0 0-.717-.26 5.453 5.453 0 0 0-1.426-.2c-.3 0-.573.028-.819.086a2.1 2.1 0 0 0-.623.242c-.17.104-.3.229-.393.374a.888.888 0 0 0-.14.49c0 .196.053.373.156.529.104.156.252.304.443.444s.423.276.696.41c.273.135.582.274.926.416.47.197.892.407 1.266.628.374.222.695.473.963.753.268.279.472.598.614.957.142.359.214.776.214 1.253 0 .657-.125 1.21-.373 1.656a3.033 3.033 0 0 1-1.012 1.085 4.38 4.38 0 0 1-1.487.596c-.566.12-1.163.18-1.79.18a9.916 9.916 0 0 1-1.84-.164 5.544 5.544 0 0 1-1.512-.493v-2.63a5.033 5.033 0 0 0 3.237 1.2c.333 0 .624-.03.872-.09.249-.06.456-.144.623-.25.166-.108.29-.234.373-.38a1.023 1.023 0 0 0-.074-1.089 2.12 2.12 0 0 0-.537-.5 5.597 5.597 0 0 0-.807-.444 27.72 27.72 0 0 0-1.007-.436c-.918-.383-1.602-.852-2.053-1.405-.45-.553-.676-1.222-.676-2.005 0-.614.123-1.141.369-1.582.246-.441.58-.804 1.004-1.089a4.494 4.494 0 0 1 1.47-.629 7.536 7.536 0 0 1 1.77-.201zm-15.113.188h9.563v2.166H9.506v9.646H6.789v-9.646H3.375z" />
+                    </svg>
+                    <span class="font-medium text-white">TypeScript</span>
+                  </div>
+                </th>
+                <th class="py-4 px-4 text-center">
+                  <div class="flex flex-col items-center gap-2">
+                    <svg class="w-8 h-8 text-[#7F52FF]" viewBox="0 0 24 24" fill="currentColor">
+                      <path d="M24 24H0V0h24L12 12Z" />
+                    </svg>
+                    <span class="font-medium text-white">Kotlin</span>
+                  </div>
+                </th>
+                <th class="py-4 px-4 text-center">
+                  <div class="flex flex-col items-center gap-2">
+                    <svg class="w-8 h-8 text-[#F05138]" viewBox="0 0 24 24" fill="currentColor">
+                      <path
+                        d="M7.508 0c-.287 0-.573 0-.86.002-.241.002-.483.003-.724.01-.132.003-.263.009-.395.015A9.154 9.154 0 0 0 4.348.15 5.492 5.492 0 0 0 2.85.645 5.04 5.04 0 0 0 .645 2.848a5.492 5.492 0 0 0-.495 1.5A9.154 9.154 0 0 0 .027 5.53c-.006.132-.012.263-.015.395a39.69 39.69 0 0 0-.01.724C0 6.935 0 7.221 0 7.508v8.984c0 .287 0 .573.002.86.002.241.003.483.01.724.003.132.009.263.015.395.023.398.063.788.123 1.18.061.398.147.788.271 1.167a5.04 5.04 0 0 0 2.203 2.203 5.492 5.492 0 0 0 1.5.495c.391.06.781.1 1.18.123.132.006.263.012.395.015.241.007.483.008.724.01.287.002.573.002.86.002h8.984c.287 0 .573 0 .86-.002.241-.002.483-.003.724-.01.132-.003.263-.009.395-.015a9.154 9.154 0 0 0 1.18-.123 5.492 5.492 0 0 0 1.5-.495 5.04 5.04 0 0 0 2.203-2.203c.124-.379.21-.769.271-1.167.06-.392.1-.782.123-1.18.006-.132.012-.263.015-.395.007-.241.008-.483.01-.724.002-.287.002-.573.002-.86V7.508c0-.287 0-.573-.002-.86a39.69 39.69 0 0 0-.01-.724 16.87 16.87 0 0 0-.015-.395 9.154 9.154 0 0 0-.123-1.18 5.492 5.492 0 0 0-.495-1.5A5.04 5.04 0 0 0 21.152.645a5.492 5.492 0 0 0-1.5-.495 9.154 9.154 0 0 0-1.18-.123 16.87 16.87 0 0 0-.395-.015 39.69 39.69 0 0 0-.724-.01C17.066 0 16.78 0 16.492 0H7.508zm6.035 3.41c4.114 4.114 2.674 4.163 2.674 4.163l-3.449 3.449c-2.426-2.426-4.163-4.347-4.163-4.347s8.581-3.265 4.938 3.265c6.37-6.37 0-6.53 0-6.53zm-6.175 4.808s1.921 1.737 4.347 4.163l-6.942 6.942s2.674 3.265-3.265 0c6.37-6.37 6.532 0 6.53 0L4.164 5.368s2.673 5.898 3.204 2.85z" />
+                    </svg>
+                    <span class="font-medium text-white">Swift</span>
+                  </div>
+                </th>
+              </tr>
+            </thead>
+            <tbody>
+              <!-- Sound Null Safety -->
+              <tr class="border-b border-white/5 hover:bg-white/5 transition-colors">
+                <td class="py-4 px-4 text-white font-medium">Sound Null Safety</td>
+                <td class="py-4 px-4 text-center">
+                  <span class="inline-flex items-center justify-center w-8 h-8 rounded-full bg-[#10B981]/20">
+                    <svg class="w-5 h-5 text-[#10B981]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                    </svg>
+                  </span>
+                </td>
+                <td class="py-4 px-4 text-center">
+                  <span class="inline-flex items-center justify-center w-8 h-8 rounded-full bg-[#EF4444]/20">
+                    <svg class="w-5 h-5 text-[#EF4444]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+                    </svg>
+                  </span>
+                </td>
+                <td class="py-4 px-4 text-center">
+                  <span class="inline-flex items-center justify-center w-8 h-8 rounded-full bg-[#F59E0B]/20">
+                    <span class="text-[#F59E0B] text-sm font-bold">~</span>
+                  </span>
+                </td>
+                <td class="py-4 px-4 text-center">
+                  <span class="inline-flex items-center justify-center w-8 h-8 rounded-full bg-[#10B981]/20">
+                    <svg class="w-5 h-5 text-[#10B981]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                    </svg>
+                  </span>
+                </td>
+                <td class="py-4 px-4 text-center">
+                  <span class="inline-flex items-center justify-center w-8 h-8 rounded-full bg-[#10B981]/20">
+                    <svg class="w-5 h-5 text-[#10B981]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                    </svg>
+                  </span>
+                </td>
+              </tr>
+
+              <!-- AOT Compilation -->
+              <tr class="border-b border-white/5 hover:bg-white/5 transition-colors">
+                <td class="py-4 px-4 text-white font-medium">AOT Native Compile</td>
+                <td class="py-4 px-4 text-center">
+                  <span class="inline-flex items-center justify-center w-8 h-8 rounded-full bg-[#10B981]/20">
+                    <svg class="w-5 h-5 text-[#10B981]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                    </svg>
+                  </span>
+                </td>
+                <td class="py-4 px-4 text-center">
+                  <span class="inline-flex items-center justify-center w-8 h-8 rounded-full bg-[#EF4444]/20">
+                    <svg class="w-5 h-5 text-[#EF4444]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+                    </svg>
+                  </span>
+                </td>
+                <td class="py-4 px-4 text-center">
+                  <span class="inline-flex items-center justify-center w-8 h-8 rounded-full bg-[#EF4444]/20">
+                    <svg class="w-5 h-5 text-[#EF4444]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+                    </svg>
+                  </span>
+                </td>
+                <td class="py-4 px-4 text-center">
+                  <span class="inline-flex items-center justify-center w-8 h-8 rounded-full bg-[#10B981]/20">
+                    <svg class="w-5 h-5 text-[#10B981]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                    </svg>
+                  </span>
+                </td>
+                <td class="py-4 px-4 text-center">
+                  <span class="inline-flex items-center justify-center w-8 h-8 rounded-full bg-[#10B981]/20">
+                    <svg class="w-5 h-5 text-[#10B981]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                    </svg>
+                  </span>
+                </td>
+              </tr>
+
+              <!-- Hot Reload -->
+              <tr class="border-b border-white/5 hover:bg-white/5 transition-colors">
+                <td class="py-4 px-4 text-white font-medium">Hot Reload</td>
+                <td class="py-4 px-4 text-center">
+                  <span class="inline-flex items-center justify-center w-8 h-8 rounded-full bg-[#10B981]/20">
+                    <svg class="w-5 h-5 text-[#10B981]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                    </svg>
+                  </span>
+                </td>
+                <td class="py-4 px-4 text-center">
+                  <span class="inline-flex items-center justify-center w-8 h-8 rounded-full bg-[#F59E0B]/20">
+                    <span class="text-[#F59E0B] text-sm font-bold">~</span>
+                  </span>
+                </td>
+                <td class="py-4 px-4 text-center">
+                  <span class="inline-flex items-center justify-center w-8 h-8 rounded-full bg-[#F59E0B]/20">
+                    <span class="text-[#F59E0B] text-sm font-bold">~</span>
+                  </span>
+                </td>
+                <td class="py-4 px-4 text-center">
+                  <span class="inline-flex items-center justify-center w-8 h-8 rounded-full bg-[#EF4444]/20">
+                    <svg class="w-5 h-5 text-[#EF4444]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+                    </svg>
+                  </span>
+                </td>
+                <td class="py-4 px-4 text-center">
+                  <span class="inline-flex items-center justify-center w-8 h-8 rounded-full bg-[#EF4444]/20">
+                    <svg class="w-5 h-5 text-[#EF4444]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+                    </svg>
+                  </span>
+                </td>
+              </tr>
+
+              <!-- Cross Platform UI -->
+              <tr class="border-b border-white/5 hover:bg-white/5 transition-colors">
+                <td class="py-4 px-4 text-white font-medium">Cross-Platform UI</td>
+                <td class="py-4 px-4 text-center">
+                  <span class="inline-flex items-center justify-center w-8 h-8 rounded-full bg-[#10B981]/20">
+                    <svg class="w-5 h-5 text-[#10B981]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                    </svg>
+                  </span>
+                </td>
+                <td class="py-4 px-4 text-center">
+                  <span class="inline-flex items-center justify-center w-8 h-8 rounded-full bg-[#F59E0B]/20">
+                    <span class="text-[#F59E0B] text-sm font-bold">~</span>
+                  </span>
+                </td>
+                <td class="py-4 px-4 text-center">
+                  <span class="inline-flex items-center justify-center w-8 h-8 rounded-full bg-[#F59E0B]/20">
+                    <span class="text-[#F59E0B] text-sm font-bold">~</span>
+                  </span>
+                </td>
+                <td class="py-4 px-4 text-center">
+                  <span class="inline-flex items-center justify-center w-8 h-8 rounded-full bg-[#F59E0B]/20">
+                    <span class="text-[#F59E0B] text-sm font-bold">~</span>
+                  </span>
+                </td>
+                <td class="py-4 px-4 text-center">
+                  <span class="inline-flex items-center justify-center w-8 h-8 rounded-full bg-[#EF4444]/20">
+                    <svg class="w-5 h-5 text-[#EF4444]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+                    </svg>
+                  </span>
+                </td>
+              </tr>
+
+              <!-- WebAssembly -->
+              <tr class="border-b border-white/5 hover:bg-white/5 transition-colors">
+                <td class="py-4 px-4 text-white font-medium">WebAssembly Support</td>
+                <td class="py-4 px-4 text-center">
+                  <span class="inline-flex items-center justify-center w-8 h-8 rounded-full bg-[#10B981]/20">
+                    <svg class="w-5 h-5 text-[#10B981]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                    </svg>
+                  </span>
+                </td>
+                <td class="py-4 px-4 text-center">
+                  <span class="inline-flex items-center justify-center w-8 h-8 rounded-full bg-[#EF4444]/20">
+                    <svg class="w-5 h-5 text-[#EF4444]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+                    </svg>
+                  </span>
+                </td>
+                <td class="py-4 px-4 text-center">
+                  <span class="inline-flex items-center justify-center w-8 h-8 rounded-full bg-[#EF4444]/20">
+                    <svg class="w-5 h-5 text-[#EF4444]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+                    </svg>
+                  </span>
+                </td>
+                <td class="py-4 px-4 text-center">
+                  <span class="inline-flex items-center justify-center w-8 h-8 rounded-full bg-[#10B981]/20">
+                    <svg class="w-5 h-5 text-[#10B981]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                    </svg>
+                  </span>
+                </td>
+                <td class="py-4 px-4 text-center">
+                  <span class="inline-flex items-center justify-center w-8 h-8 rounded-full bg-[#EF4444]/20">
+                    <svg class="w-5 h-5 text-[#EF4444]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+                    </svg>
+                  </span>
+                </td>
+              </tr>
+
+              <!-- Single Codebase -->
+              <tr class="hover:bg-white/5 transition-colors">
+                <td class="py-4 px-4 text-white font-medium">Single Codebase All Platforms</td>
+                <td class="py-4 px-4 text-center">
+                  <span class="inline-flex items-center justify-center w-8 h-8 rounded-full bg-[#10B981]/20">
+                    <svg class="w-5 h-5 text-[#10B981]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                    </svg>
+                  </span>
+                </td>
+                <td class="py-4 px-4 text-center">
+                  <span class="inline-flex items-center justify-center w-8 h-8 rounded-full bg-[#F59E0B]/20">
+                    <span class="text-[#F59E0B] text-sm font-bold">~</span>
+                  </span>
+                </td>
+                <td class="py-4 px-4 text-center">
+                  <span class="inline-flex items-center justify-center w-8 h-8 rounded-full bg-[#F59E0B]/20">
+                    <span class="text-[#F59E0B] text-sm font-bold">~</span>
+                  </span>
+                </td>
+                <td class="py-4 px-4 text-center">
+                  <span class="inline-flex items-center justify-center w-8 h-8 rounded-full bg-[#F59E0B]/20">
+                    <span class="text-[#F59E0B] text-sm font-bold">~</span>
+                  </span>
+                </td>
+                <td class="py-4 px-4 text-center">
+                  <span class="inline-flex items-center justify-center w-8 h-8 rounded-full bg-[#EF4444]/20">
+                    <svg class="w-5 h-5 text-[#EF4444]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+                    </svg>
+                  </span>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- Legend -->
+        <div class="flex flex-wrap items-center justify-center gap-6 mb-12">
+          <div class="flex items-center gap-2">
+            <span class="inline-flex items-center justify-center w-6 h-6 rounded-full bg-[#10B981]/20">
+              <svg class="w-4 h-4 text-[#10B981]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+              </svg>
+            </span>
+            <span class="text-dart-muted text-sm">Full Support</span>
+          </div>
+          <div class="flex items-center gap-2">
+            <span class="inline-flex items-center justify-center w-6 h-6 rounded-full bg-[#F59E0B]/20">
+              <span class="text-[#F59E0B] text-xs font-bold">~</span>
+            </span>
+            <span class="text-dart-muted text-sm">Partial / Third-party</span>
+          </div>
+          <div class="flex items-center gap-2">
+            <span class="inline-flex items-center justify-center w-6 h-6 rounded-full bg-[#EF4444]/20">
+              <svg class="w-4 h-4 text-[#EF4444]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+              </svg>
+            </span>
+            <span class="text-dart-muted text-sm">Not Supported</span>
+          </div>
+        </div>
+
+        <!-- Highlight Cards -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-4xl mx-auto">
+          <div
+            class="fade-in-element opacity-0 p-6 rounded-2xl bg-gradient-to-br from-dart-blue/10 to-transparent border border-dart-blue/20 text-center">
+            <div
+              class="text-4xl font-bold bg-gradient-to-r from-dart-blue to-dart-cyan bg-clip-text text-transparent mb-2">
+              6/6</div>
+            <div class="text-dart-muted text-sm">Features with Full Support</div>
+          </div>
+          <div
+            class="fade-in-element opacity-0 p-6 rounded-2xl bg-gradient-to-br from-[#10B981]/10 to-transparent border border-[#10B981]/20 text-center">
+            <div class="text-4xl font-bold text-[#10B981] mb-2">100%</div>
+            <div class="text-dart-muted text-sm">Type Safe by Default</div>
+          </div>
+          <div
+            class="fade-in-element opacity-0 p-6 rounded-2xl bg-gradient-to-br from-[#F59E0B]/10 to-transparent border border-[#F59E0B]/20 text-center">
+            <div class="text-4xl font-bold text-[#FBBF24] mb-2">1</div>
+            <div class="text-dart-muted text-sm">Codebase for All Platforms</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Hot Reload Section -->
+    <section id="hot-reload"
+      class="py-32 relative bg-gradient-to-b from-dart-dark via-dart-darker to-dart-dark overflow-hidden">
+      <!-- Background Effects -->
+      <div class="absolute inset-0 pointer-events-none">
+        <div
+          class="absolute top-1/2 left-0 -translate-y-1/2 w-[500px] h-[500px] bg-[#FF6B6B]/10 rounded-full blur-[120px]">
+        </div>
+        <div
+          class="absolute top-1/2 right-0 -translate-y-1/2 w-[400px] h-[400px] bg-[#4ECDC4]/10 rounded-full blur-[100px]">
+        </div>
+      </div>
+
+      <div class="relative z-10 max-w-7xl mx-auto px-6">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-20 items-center">
+
+          <!-- Left Column: Content -->
+          <div>
+            <span
+              class="fade-in-element opacity-0 inline-flex items-center gap-2 px-4 py-2 rounded-full bg-[#FF6B6B]/10 border border-[#FF6B6B]/30 text-[#FF6B6B] text-sm font-medium mb-6">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                  d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15" />
+              </svg>
+              Developer Experience
+            </span>
+
+            <h2 class="fade-in-element opacity-0 text-3xl md:text-4xl lg:text-5xl font-bold mb-6 leading-tight">
+              <span class="bg-gradient-to-r from-[#FF6B6B] to-[#4ECDC4] bg-clip-text text-transparent">Hot
+                Reload</span><br>
+              Changes in Milliseconds
+            </h2>
+
+            <p class="fade-in-element opacity-0 text-lg text-dart-muted mb-8 leading-relaxed">
+              See your changes instantly without losing app state. Dart's Hot Reload injects updated code into the
+              running
+              VM, making development feel like magic.
+            </p>
+
+            <!-- Benefits List -->
+            <div class="space-y-6 mb-10">
+              <div class="fade-in-element opacity-0 flex items-start gap-4">
+                <div
+                  class="w-12 h-12 rounded-xl bg-gradient-to-br from-[#FF6B6B] to-[#EE5A5A] flex items-center justify-center flex-shrink-0">
+                  <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                      d="M13 10V3L4 14h7v7l9-11h-7z" />
+                  </svg>
+                </div>
+                <div>
+                  <h4 class="font-bold text-white text-lg mb-1">Sub-Second Updates</h4>
+                  <p class="text-dart-muted">Changes appear in ~400ms on average. No waiting for full rebuilds or
+                    restarts.</p>
+                </div>
+              </div>
+
+              <div class="fade-in-element opacity-0 flex items-start gap-4">
+                <div
+                  class="w-12 h-12 rounded-xl bg-gradient-to-br from-[#4ECDC4] to-[#44B8B0] flex items-center justify-center flex-shrink-0">
+                  <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                      d="M8 7h12m0 0l-4-4m4 4l-4 4m0 6H4m0 0l4 4m-4-4l4-4" />
+                  </svg>
+                </div>
+                <div>
+                  <h4 class="font-bold text-white text-lg mb-1">State Preservation</h4>
+                  <p class="text-dart-muted">Keep your current navigation, form inputs, and app state while updating the
+                    UI.</p>
+                </div>
+              </div>
+
+              <div class="fade-in-element opacity-0 flex items-start gap-4">
+                <div
+                  class="w-12 h-12 rounded-xl bg-gradient-to-br from-[#A78BFA] to-[#8B5CF6] flex items-center justify-center flex-shrink-0">
+                  <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                      d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z" />
+                  </svg>
+                </div>
+                <div>
+                  <h4 class="font-bold text-white text-lg mb-1">Instant Experimentation</h4>
+                  <p class="text-dart-muted">Try ideas, tweak designs, and iterate on UIs at the speed of thought.</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- CTA Buttons -->
+            <div class="fade-in-element opacity-0 flex flex-col sm:flex-row gap-4">
+              <a href="https://docs.flutter.dev/tools/hot-reload" target="_blank" rel="noopener noreferrer"
+                class="inline-flex items-center justify-center gap-3 px-6 py-3 rounded-xl bg-gradient-to-r from-[#FF6B6B] to-[#4ECDC4] text-white font-semibold hover:shadow-xl hover:shadow-[#FF6B6B]/30 transition-all hover:scale-105 group">
+                Learn Hot Reload
+                <svg class="w-5 h-5 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor"
+                  viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                </svg>
+              </a>
+            </div>
+          </div>
+
+          <!-- Right Column: Visual Demo -->
+          <div class="fade-in-element opacity-0">
+            <div class="relative">
+              <!-- Glow -->
+              <div
+                class="absolute -inset-4 bg-gradient-to-r from-[#FF6B6B]/30 to-[#4ECDC4]/30 rounded-3xl blur-2xl opacity-50">
+              </div>
+
+              <!-- Demo Container -->
+              <div class="relative rounded-2xl overflow-hidden border border-white/10 bg-[#0d1117] shadow-2xl">
+                <!-- Header -->
+                <div class="flex items-center justify-between px-4 py-3 bg-[#161b22] border-b border-white/5">
+                  <div class="flex items-center gap-2">
+                    <span class="w-3 h-3 rounded-full bg-[#ff5f57]"></span>
+                    <span class="w-3 h-3 rounded-full bg-[#febc2e]"></span>
+                    <span class="w-3 h-3 rounded-full bg-[#28c840]"></span>
+                  </div>
+                  <span class="text-xs text-dart-muted font-mono">Development Workflow</span>
+                  <div class="w-12"></div>
+                </div>
+
+                <!-- Workflow Animation -->
+                <div class="p-8">
+                  <div class="flex flex-col items-center gap-6">
+                    <!-- Step 1: Edit -->
+                    <div class="w-full flex items-center gap-4 p-4 rounded-xl bg-white/5 border border-[#FF6B6B]/30">
+                      <div class="w-12 h-12 rounded-lg bg-[#FF6B6B]/20 flex items-center justify-center flex-shrink-0">
+                        <svg class="w-6 h-6 text-[#FF6B6B]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z" />
+                        </svg>
+                      </div>
+                      <div class="flex-1">
+                        <div class="font-semibold text-white">1. Edit Code</div>
+                        <div class="text-dart-muted text-sm">Make changes in your IDE</div>
+                      </div>
+                      <code class="text-[#FF6B6B] text-sm font-mono bg-[#FF6B6B]/10 px-2 py-1 rounded">Ctrl+S</code>
+                    </div>
+
+                    <!-- Arrow -->
+                    <div class="w-px h-8 bg-gradient-to-b from-[#FF6B6B] to-[#4ECDC4]"></div>
+
+                    <!-- Step 2: Hot Reload -->
+                    <div
+                      class="w-full flex items-center gap-4 p-4 rounded-xl bg-white/5 border border-[#4ECDC4]/30 animate-pulse">
+                      <div class="w-12 h-12 rounded-lg bg-[#4ECDC4]/20 flex items-center justify-center flex-shrink-0">
+                        <svg class="w-6 h-6 text-[#4ECDC4]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15" />
+                        </svg>
+                      </div>
+                      <div class="flex-1">
+                        <div class="font-semibold text-white">2. Hot Reload</div>
+                        <div class="text-dart-muted text-sm">VM injects updated code</div>
+                      </div>
+                      <span class="text-[#4ECDC4] text-sm font-mono bg-[#4ECDC4]/10 px-2 py-1 rounded">~400ms</span>
+                    </div>
+
+                    <!-- Arrow -->
+                    <div class="w-px h-8 bg-gradient-to-b from-[#4ECDC4] to-[#A78BFA]"></div>
+
+                    <!-- Step 3: See Changes -->
+                    <div class="w-full flex items-center gap-4 p-4 rounded-xl bg-white/5 border border-[#A78BFA]/30">
+                      <div class="w-12 h-12 rounded-lg bg-[#A78BFA]/20 flex items-center justify-center flex-shrink-0">
+                        <svg class="w-6 h-6 text-[#A78BFA]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
+                          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z" />
+                        </svg>
+                      </div>
+                      <div class="flex-1">
+                        <div class="font-semibold text-white">3. See Changes</div>
+                        <div class="text-dart-muted text-sm">Instant visual feedback</div>
+                      </div>
+                      <span class="inline-flex items-center gap-1 text-[#A78BFA] text-sm font-medium">
+                        <span class="w-2 h-2 rounded-full bg-[#10B981] animate-pulse"></span>
+                        Live
+                      </span>
+                    </div>
+                  </div>
+
+                  <!-- Stats -->
+                  <div class="grid grid-cols-3 gap-4 mt-8 pt-6 border-t border-white/5">
+                    <div class="text-center">
+                      <div class="text-2xl font-bold text-[#FF6B6B]">10x</div>
+                      <div class="text-dart-muted text-xs">Faster Iteration</div>
+                    </div>
+                    <div class="text-center">
+                      <div class="text-2xl font-bold text-[#4ECDC4]">100%</div>
+                      <div class="text-dart-muted text-xs">State Preserved</div>
+                    </div>
+                    <div class="text-center">
+                      <div class="text-2xl font-bold text-[#A78BFA]">0</div>
+                      <div class="text-dart-muted text-xs">App Restarts</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Comparison Bar -->
+        <div class="fade-in-element opacity-0 mt-20 max-w-4xl mx-auto">
+          <div class="text-center mb-8">
+            <h3 class="text-xl font-bold text-white mb-2">Traditional vs Hot Reload Development</h3>
+            <p class="text-dart-muted text-sm">See the difference in development workflow speed</p>
+          </div>
+          <div class="space-y-6">
+            <div>
+              <div class="flex items-center justify-between mb-2">
+                <span class="text-dart-muted text-sm">Traditional Rebuild</span>
+                <span class="text-[#EF4444] text-sm font-mono">~30-60 seconds</span>
+              </div>
+              <div class="h-4 rounded-full bg-white/5 overflow-hidden">
+                <div class="h-full w-full bg-gradient-to-r from-[#EF4444] to-[#F87171] rounded-full"></div>
+              </div>
+            </div>
+            <div>
+              <div class="flex items-center justify-between mb-2">
+                <span class="text-dart-muted text-sm">Dart Hot Reload</span>
+                <span class="text-[#10B981] text-sm font-mono">~400ms</span>
+              </div>
+              <div class="h-4 rounded-full bg-white/5 overflow-hidden">
+                <div class="h-full w-[2%] bg-gradient-to-r from-[#10B981] to-[#4ECDC4] rounded-full"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Dart Features Section -->
+    <section id="dart-features" class="py-32 relative bg-gradient-to-b from-dart-dark via-dart-darker to-dart-dark">
+      <div class="max-w-7xl mx-auto px-6">
+        <div class="text-center mb-16">
+          <span
+            class="fade-in-element opacity-0 inline-block px-4 py-2 rounded-full bg-dart-cyan/10 border border-dart-cyan/30 text-dart-cyan text-sm font-medium mb-6">
+            Language Features
+          </span>
+          <h2 class="fade-in-element opacity-0 text-4xl md:text-5xl lg:text-6xl font-bold mb-6">
+            Performance & <span
+              class="bg-gradient-to-r from-dart-blue to-dart-cyan bg-clip-text text-transparent">Developer
+              Experience</span>
+          </h2>
+          <p class="fade-in-element opacity-0 max-w-2xl mx-auto text-xl text-dart-muted">
+            Modern language features designed for both speed and productivity.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <!-- AOT Compilation -->
+          <div
+            class="fade-in-element opacity-0 p-6 rounded-2xl bg-white/5 border border-white/5 hover:border-dart-blue/30 transition-all group">
+            <div
+              class="w-12 h-12 rounded-xl bg-gradient-to-br from-dart-blue to-dart-cyan flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
+              <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z" />
+              </svg>
+            </div>
+            <h3 class="font-bold text-lg mb-2">AOT Compilation</h3>
+            <p class="text-dart-muted text-sm">Compiles to native machine code for instant startup and predictable
+              performance.</p>
+          </div>
+
+          <!-- JIT Development -->
+          <div
+            class="fade-in-element opacity-0 p-6 rounded-2xl bg-white/5 border border-white/5 hover:border-dart-blue/30 transition-all group"
+            style="animation-delay: 0.1s;">
+            <div
+              class="w-12 h-12 rounded-xl bg-gradient-to-br from-dart-blue to-dart-cyan flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
+              <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                  d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15" />
+              </svg>
+            </div>
+            <h3 class="font-bold text-lg mb-2">Hot Reload</h3>
+            <p class="text-dart-muted text-sm">JIT compilation during development enables sub-second hot reload for
+              rapid
+              iteration.</p>
+          </div>
+
+          <!-- Sound Null Safety -->
+          <div
+            class="fade-in-element opacity-0 p-6 rounded-2xl bg-white/5 border border-white/5 hover:border-dart-blue/30 transition-all group"
+            style="animation-delay: 0.2s;">
+            <div
+              class="w-12 h-12 rounded-xl bg-gradient-to-br from-dart-blue to-dart-cyan flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
+              <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                  d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+              </svg>
+            </div>
+            <h3 class="font-bold text-lg mb-2">Sound Null Safety</h3>
+            <p class="text-dart-muted text-sm">Eliminate null reference errors at compile time with Dart's sound null
+              safety system.</p>
+          </div>
+
+          <!-- Pattern Matching -->
+          <div
+            class="fade-in-element opacity-0 p-6 rounded-2xl bg-white/5 border border-white/5 hover:border-dart-blue/30 transition-all group"
+            style="animation-delay: 0.3s;">
+            <div
+              class="w-12 h-12 rounded-xl bg-gradient-to-br from-dart-blue to-dart-cyan flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
+              <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                  d="M4 5a1 1 0 011-1h14a1 1 0 011 1v2a1 1 0 01-1 1H5a1 1 0 01-1-1V5zM4 13a1 1 0 011-1h6a1 1 0 011 1v6a1 1 0 01-1 1H5a1 1 0 01-1-1v-6zM16 13a1 1 0 011-1h2a1 1 0 011 1v6a1 1 0 01-1 1h-2a1 1 0 01-1-1v-6z" />
+              </svg>
+            </div>
+            <h3 class="font-bold text-lg mb-2">Pattern Matching</h3>
+            <p class="text-dart-muted text-sm">Destructure data with powerful pattern matching and switch expressions
+              (Dart 3+).</p>
+          </div>
+
+          <!-- Async/Await -->
+          <div
+            class="fade-in-element opacity-0 p-6 rounded-2xl bg-white/5 border border-white/5 hover:border-dart-blue/30 transition-all group"
+            style="animation-delay: 0.4s;">
+            <div
+              class="w-12 h-12 rounded-xl bg-gradient-to-br from-dart-blue to-dart-cyan flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
+              <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                  d="M8 9l3 3-3 3m5 0h3M5 20h14a2 2 0 002-2V6a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
+              </svg>
+            </div>
+            <h3 class="font-bold text-lg mb-2">Async/Await</h3>
+            <p class="text-dart-muted text-sm">First-class async support with Futures and Streams for elegant
+              asynchronous
+              code.</p>
+          </div>
+
+          <!-- Isolates -->
+          <div
+            class="fade-in-element opacity-0 p-6 rounded-2xl bg-white/5 border border-white/5 hover:border-dart-blue/30 transition-all group"
+            style="animation-delay: 0.5s;">
+            <div
+              class="w-12 h-12 rounded-xl bg-gradient-to-br from-dart-blue to-dart-cyan flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
+              <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                  d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10" />
+              </svg>
+            </div>
+            <h3 class="font-bold text-lg mb-2">Isolates</h3>
+            <p class="text-dart-muted text-sm">True parallelism with isolates for CPU-intensive tasks without shared
+              memory bugs.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Code Meets Beauty Section -->
+    <section id="code" class="py-32 relative">
+      <div class="max-w-7xl mx-auto px-6">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+          <div>
+            <span
+              class="fade-in-element opacity-0 inline-block px-4 py-2 rounded-full bg-dart-blue/10 border border-dart-blue/30 text-dart-cyan text-sm font-medium mb-6">
+              Code Meets Beauty
+            </span>
+            <h2 class="fade-in-element opacity-0 text-4xl md:text-5xl font-bold mb-6">
+              Expressive, <span class="bg-gradient-to-r from-dart-blue to-dart-cyan bg-clip-text text-transparent">Clean
+                Syntax</span>
+            </h2>
+            <p class="fade-in-element opacity-0 text-xl text-dart-muted mb-8 leading-relaxed">
+              Dart's modern syntax is designed for clarity and expressiveness. Write less code, make fewer mistakes, and
+              enjoy every line you write.
+            </p>
+
+            <div class="space-y-4">
+              <div class="fade-in-element opacity-0 flex items-center gap-4">
+                <div class="w-8 h-8 rounded-lg bg-dart-cyan/20 flex items-center justify-center">
+                  <svg class="w-4 h-4 text-dart-cyan" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                  </svg>
+                </div>
+                <span class="text-dart-muted">Null safety built into the language</span>
+              </div>
+              <div class="fade-in-element opacity-0 flex items-center gap-4">
+                <div class="w-8 h-8 rounded-lg bg-dart-cyan/20 flex items-center justify-center">
+                  <svg class="w-4 h-4 text-dart-cyan" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                  </svg>
+                </div>
+                <span class="text-dart-muted">Async/await for asynchronous code</span>
+              </div>
+              <div class="fade-in-element opacity-0 flex items-center gap-4">
+                <div class="w-8 h-8 rounded-lg bg-dart-cyan/20 flex items-center justify-center">
+                  <svg class="w-4 h-4 text-dart-cyan" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                  </svg>
+                </div>
+                <span class="text-dart-muted">Pattern matching and records</span>
+              </div>
+              <div class="fade-in-element opacity-0 flex items-center gap-4">
+                <div class="w-8 h-8 rounded-lg bg-dart-cyan/20 flex items-center justify-center">
+                  <svg class="w-4 h-4 text-dart-cyan" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                  </svg>
+                </div>
+                <span class="text-dart-muted">Extension methods for cleaner APIs</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Code Block -->
+          <div class="fade-in-element opacity-0">
+            <div
+              class="code-window rounded-3xl overflow-hidden border border-white/10 bg-dart-darker/80 backdrop-blur-xl shadow-2xl">
+              <div class="flex items-center gap-2 px-5 py-4 border-b border-white/5">
+                <div class="w-3 h-3 rounded-full bg-[#FF5F57]"></div>
+                <div class="w-3 h-3 rounded-full bg-[#FEBC2E]"></div>
+                <div class="w-3 h-3 rounded-full bg-[#28C840]"></div>
+                <span class="ml-4 text-sm text-dart-muted font-mono">main.dart</span>
+              </div>
+              <div class="p-6 font-mono text-sm leading-relaxed overflow-x-auto">
+                <pre class="text-dart-muted"><code><span class="text-[#C792EA]">class</span> <span class="text-[#FFCB6B]">User</span> {
+  <span class="text-[#C792EA]">final</span> <span class="text-[#82AAFF]">String</span> name;
+  <span class="text-[#C792EA]">final</span> <span class="text-[#82AAFF]">int</span>? age;  <span class="text-[#546E7A]">// Null-safe</span>
+
+  <span class="text-[#FFCB6B]">User</span>({<span class="text-[#C792EA]">required</span> <span class="text-[#C792EA]">this</span>.name, <span class="text-[#C792EA]">this</span>.age});
+
+  <span class="text-[#82AAFF]">String</span> <span class="text-[#82AAFF]">get</span> greeting => 
+    <span class="text-[#C3E88D]">'Hello, </span><span class="text-[#89DDFF]">$</span><span class="text-white">name</span><span class="text-[#C3E88D]">!'</span>;
+}
+
+<span class="text-[#C792EA]">Future</span>&lt;<span class="text-[#C792EA]">void</span>&gt; <span class="text-[#82AAFF]">main</span>() <span class="text-[#C792EA]">async</span> {
+  <span class="text-[#C792EA]">final</span> users = <span class="text-[#C792EA]">await</span> <span class="text-[#82AAFF]">fetchUsers</span>();
+  
+  <span class="text-[#C792EA]">for</span> (<span class="text-[#C792EA]">final</span> user <span class="text-[#C792EA]">in</span> users) {
+    <span class="text-[#82AAFF]">print</span>(user.greeting);
+  }
+}</code></pre>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Community Section -->
+    <section id="community" class="py-32 relative bg-gradient-to-b from-dart-dark via-dart-darker to-dart-dark">
+      <div class="max-w-7xl mx-auto px-6">
+        <div class="text-center mb-20">
+          <span
+            class="fade-in-element opacity-0 inline-block px-4 py-2 rounded-full bg-dart-cyan/10 border border-dart-cyan/30 text-dart-cyan text-sm font-medium mb-6">
+            Community & Future
+          </span>
+          <h2 class="fade-in-element opacity-0 text-4xl md:text-5xl lg:text-6xl font-bold mb-6">
+            Backed by <span
+              class="bg-gradient-to-r from-dart-blue to-dart-cyan bg-clip-text text-transparent">Google</span>
+          </h2>
+          <p class="fade-in-element opacity-0 max-w-2xl mx-auto text-xl text-dart-muted">
+            Open-source, community-driven, and constantly evolving with cutting-edge features.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <div
+            class="fade-in-element opacity-0 text-center p-8 rounded-3xl bg-white/5 border border-white/5 hover:border-dart-blue/30 transition-all">
+            <div
+              class="w-16 h-16 mx-auto rounded-2xl bg-gradient-to-br from-dart-blue to-dart-cyan flex items-center justify-center mb-6">
+              <svg class="w-8 h-8 text-white" viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" />
+                <path
+                  d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" />
+                <path
+                  d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z" />
+                <path
+                  d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" />
+              </svg>
+            </div>
+            <h3 class="text-xl font-bold mb-3">Google Backed</h3>
+            <p class="text-dart-muted">
+              Developed and maintained by Google with a dedicated team and long-term commitment to the language.
+            </p>
+          </div>
+
+          <div
+            class="fade-in-element opacity-0 text-center p-8 rounded-3xl bg-white/5 border border-white/5 hover:border-dart-blue/30 transition-all"
+            style="animation-delay: 0.1s;">
+            <div
+              class="w-16 h-16 mx-auto rounded-2xl bg-gradient-to-br from-dart-blue to-dart-cyan flex items-center justify-center mb-6">
+              <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                  d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z" />
+              </svg>
+            </div>
+            <h3 class="text-xl font-bold mb-3">Open Source</h3>
+            <p class="text-dart-muted">
+              Fully open-source with an active community contributing packages, tools, and improvements daily.
+            </p>
+          </div>
+
+          <div
+            class="fade-in-element opacity-0 text-center p-8 rounded-3xl bg-white/5 border border-white/5 hover:border-dart-blue/30 transition-all"
+            style="animation-delay: 0.2s;">
+            <div
+              class="w-16 h-16 mx-auto rounded-2xl bg-gradient-to-br from-dart-blue to-dart-cyan flex items-center justify-center mb-6">
+              <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                  d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6" />
+              </svg>
+            </div>
+            <h3 class="text-xl font-bold mb-3">Growing Fast</h3>
+            <p class="text-dart-muted">
+              One of the fastest-growing languages with new features, improved performance, and expanding ecosystem.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Final CTA Section -->
+    <section id="cta" class="py-32 relative overflow-hidden">
+      <div class="absolute inset-0">
+        <div
+          class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] bg-gradient-to-r from-dart-blue/20 to-dart-cyan/20 rounded-full blur-3xl">
+        </div>
+      </div>
+
+      <div class="relative z-10 max-w-4xl mx-auto px-6 text-center">
+        <h2 class="fade-in-element opacity-0 text-4xl md:text-5xl lg:text-6xl font-bold mb-6">
+          Ready to <span class="bg-gradient-to-r from-dart-blue to-dart-cyan bg-clip-text text-transparent">Start
+            Building?</span>
+        </h2>
+        <p class="fade-in-element opacity-0 text-xl text-dart-muted mb-12 max-w-2xl mx-auto">
+          Join millions of developers who are already using Dart to create amazing experiences across every platform.
+        </p>
+
+        <div class="fade-in-element opacity-0 flex flex-col sm:flex-row items-center justify-center gap-4">
+          <a href="https://dart.dev/get-dart" target="_blank" rel="noopener noreferrer"
+            class="group px-10 py-5 rounded-2xl bg-gradient-to-r from-dart-blue to-dart-cyan text-white font-bold text-lg hover:shadow-2xl hover:shadow-dart-blue/40 transition-all hover:scale-105 flex items-center gap-3 animate-glow">
+            Install Dart Now
+            <svg class="w-5 h-5 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor"
+              viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+            </svg>
+          </a>
+          <a href="https://dart.dev/guides" target="_blank" rel="noopener noreferrer"
+            class="px-10 py-5 rounded-2xl bg-white/5 border border-white/10 text-white font-bold text-lg hover:bg-white/10 hover:border-white/20 transition-all backdrop-blur-sm">
+            Read Documentation
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-12 border-t border-white/5">
+      <div class="max-w-7xl mx-auto px-6">
+        <div class="flex flex-col md:flex-row items-center justify-between gap-6">
+          <div class="flex items-center gap-3">
+            <div class="w-8 h-8 rounded-lg flex items-center justify-center overflow-hidden">
+              <img src="https://upload.wikimedia.org/wikipedia/commons/c/c6/Dart_logo.png" alt="Dart logo"
+                class="w-full h-full object-contain" width="32" height="32">
+            </div>
+            <span class="font-semibold">Dart</span>
+          </div>
+
+          <nav class="flex items-center gap-6 text-sm text-dart-muted" aria-label="Footer navigation">
+            <a href="https://dart.dev" target="_blank" rel="noopener noreferrer"
+              class="hover:text-white transition-colors">dart.dev</a>
+            <a href="https://pub.dev" target="_blank" rel="noopener noreferrer"
+              class="hover:text-white transition-colors">pub.dev</a>
+            <a href="https://github.com/dart-lang" target="_blank" rel="noopener noreferrer"
+              class="hover:text-white transition-colors">GitHub</a>
+            <a href="https://twitter.com/dart_lang" target="_blank" rel="noopener noreferrer"
+              class="hover:text-white transition-colors">Twitter</a>
+          </nav>
+
+          <div class="text-sm text-dart-muted">
+            Made with 💙 for the Dart community
+          </div>
+        </div>
+      </div>
+    </footer>
+
+  </main>
+
+</body>
+
+</html>
